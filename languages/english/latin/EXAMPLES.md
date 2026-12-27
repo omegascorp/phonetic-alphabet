@@ -26,11 +26,11 @@ Draft 0.1 · [Alphabet](README.md) · [Rules](RULES.md) · [Dictionary](DICTIONA
 
 **Symbols**
 
-> Maikəl and Ai wɔkt þrū ðə gāt. Ə litəl dog ran ʌp tū ʌs. It had ə red bɔl in its mauþ.
+> Maikəl and Ai wɔkt þrū ðə geit. Ə litəl dog ran ʌp tū ʌs. It had ə red bɔl in its mauþ.
 
 **Keyboard fallback**
 
-> Maikuhl and Ai wawkt throo dhuh gayt. Uh lituhl dog ran up too us. It had uh red bawl in its mauth.
+> Maikuhl and Ai wawkt throo dhuh geit. Uh lituhl dog ran up too us. It had uh red bawl in its mauth.
 
 ## A pronunciation lesson
 
@@ -52,8 +52,8 @@ Listen for the extra g in *English* and *finger*. It is absent from *singer*.
 
 **Ordinary reply** — Boil water. Put a tea bag in a cup. Add the water and wait three minutes.
 
-**Symbol reply** — Boil wɔtər. Put ə tī bag in ə kʌp. Ad ðə wɔtər and wāt þrī minits.
+**Symbol reply** — Boil wɔtər. Put ə tī bag in ə kʌp. Ad ðə wɔtər and weit þrī minits.
 
-**Keyboard fallback** — Boil wawtuhr. Puut uh tee bag in uh kup. Ad dhuh wawtuhr and wayt three minits.
+**Keyboard fallback** — Boil wawtuhr. Puut uh tee bag in uh kup. Ad dhuh wawtuhr and weit three minits.
 
 Keep the spelling of technical content intact, as in “Run `git status` and send mī ðə rizʌlt.”

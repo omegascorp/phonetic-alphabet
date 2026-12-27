@@ -15,7 +15,7 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | I | Ai | Ai | pronoun |
 | you | yū | yoo |  |
 | we | wī | wee |  |
-| they | ðā | dhay |  |
+| they | ðei | dhei |  |
 | he | hī | hee |  |
 | she | šī | shee |  |
 | my | mai | mai |  |
@@ -23,7 +23,7 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | this | ðis | dhis |  |
 | that | ðat | dhat |  |
 | these | ðīz | dheez |  |
-| those | ðōz | dhohz |  |
+| those | ðouz | dhouz |  |
 | is | iz | iz |  |
 | are | or | or | /ɑɹ/ |
 | or | ɔr | awr | /ɔɹ/ |
@@ -46,13 +46,13 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | where, wear | wer | wer |  |
 | their, there | ðer | dher |  |
 | here, hear | hir | hir |  |
-| know, no | nō | noh |  |
+| know, no | nou | nou |  |
 | new, knew | nū | noo |  |
 | how | hau | hau |  |
 | what | wʌt | wut |  |
 | why | wai | wai |  |
 | yes | yes | yes |  |
-| hello | həlō | huhloh |  |
+| hello | həlou | huhlou |  |
 | please | plīz | pleez |  |
 | thank | þaŋk | thangk |  |
 | ready | redī | redee |  |
@@ -86,8 +86,8 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | live | liv | liv | reside |
 | live | laiv | laiv | broadcasting now |
 | house, houses | haus, hauziz | haus, hauziz | nouns |
-| don't, I'm, wouldn't | dōn't, Ai'm, wudən't | dohn't, Ai'm, wuuduhn't | match source apostrophe style |
-| going to, gonna | gōiŋ tū, gʌnə | gohing too, gunuh | preserve the source form |
+| don't, I'm, wouldn't | doun't, Ai'm, wudən't | doun't, Ai'm, wuuduhn't | match source apostrophe style |
+| going to, gonna | gouiŋ tū, gʌnə | gouing too, gunuh | preserve the source form |
 
 ## Variant defaults
 
@@ -95,7 +95,7 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | --- | --- | --- | --- |
 | either | īðər | eedhuhr | aiðər |
 | route | rūt | root | raut |
-| tomato | təmātō | tuhmaytoh | təmotō with /ɑ/ |
+| tomato | təmeitou | tuhmeitou | təmotou with /ɑ/ |
 | often | ɔfən | awfuhn | ɔftən |
 | with | wið | widh | wiþ |
 | poor | pur | puur | pɔr |
@@ -108,6 +108,6 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | Michael | Maikəl | Maikuhl |
 | George | Jɔrj | Jawrj |
 | London | Lʌndən | Lunduhn |
-| café | kafā | kafay |
-| résumé | rezəmā | rezuhmay |
-| ballet | balā | balay |
+| café | kafei | kafei |
+| résumé | rezəmei | rezuhmei |
+| ballet | balei | balei |

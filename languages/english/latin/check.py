@@ -88,7 +88,13 @@ for short, typed in samples:
     check(to_compact(typed), short)
 
 prompt = read("AI.md")
-check(cases["though"], "ðō")
+check(cases["though"], "ðou")
+for sound, pair in zip(("aɪ", "eɪ", "ɔɪ", "aʊ", "oʊ"), ("ai", "ei", "oi", "au", "ou")):
+    check(alphabet[sound], (pair, pair))
+    assert pair in prompt
+for column in (0, 1):
+    check(spell(["ɛ", "ɪ"], column), "e-i")
+    check(spell(["ɑ", "ʊ"], column), "o-u" if column == 0 else "o-uu")
 check(dict(re.findall(r"(.)=([a-z]+)", prompt)), {
     symbol: typed for symbol, typed in alphabet.values() if symbol != typed
 })

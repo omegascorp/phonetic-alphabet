@@ -49,10 +49,12 @@ def pair_report(data):
 
 
 def read_form(field):
+    # Translate current diphthongs into the study's original unit names.
+    current = {"ei": "ay", "ou": "oh"}
     tokens = []
     while field:
-        token = field[:2] if field[:2] in UNITS else field[0]
-        tokens.append(token)
+        token = field[:2] if field[:2] in UNITS or field[:2] in current else field[0]
+        tokens.append(current.get(token, token))
         field = field[len(token):]
     return tuple(tokens)
 
@@ -134,7 +136,7 @@ if __name__ == "__main__":
     collision_report(data, "aw -> o", {"aw": ("o",)})
     collision_report(data, "aw -> o except before r", {"aw": ("o",)}, True)
     spelling_report(data, "baseline", {})
-    spelling_report(data, "regular glides", {"ay":"ei", "oh":"ou"})
+    spelling_report(data, "current diphthongs", {"ay":"ei", "oh":"ou"})
     spelling_report(data, "one-key schwa", {"uh":"q"})
     spelling_report(data, "swap with stressed uhr", {"uh":"u", "u":"uh", "ur":"uhr"})
     spelling_report(data, "swap only", {"uh":"u", "u":"uh"})

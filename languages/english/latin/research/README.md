@@ -1,6 +1,7 @@
 # Can the English vowel table be smaller?
 
-This study compares ASCII keyboard fallbacks. The primary spelling uses symbols such as **ə** and **ðō**.
+This study compares ASCII keyboard fallbacks. The primary spelling uses symbols such as **ə** and **ðou**. The original keyboard baseline is retained for comparison.
+
 **Recommendation for draft 0.1** — Keep the 16 vowel spellings for the default accent. All 120 possible pairs of vowel units have at least one contrast in the dictionary test. A smaller set of printed symbols is still possible. Different sounds can share a letter as long as the full spellings remain distinct.
 
 ## What disappears in a merger?
@@ -22,13 +23,13 @@ Each spelling was decoded back to its original sound sequence. All entries passe
 
 | Keyboard variant | Characters | Separator hyphens | Entries containing changed units |
 | --- | ---: | ---: | ---: |
-| Current spelling | 962,521 | 597 | 0 |
-| Replace **ay, oh** with **ei, ou** | 962,458 | 534 | 26,480 |
+| Original spelling | 962,521 | 597 | 0 |
+| Current spelling with **ei, ou** | 962,458 | 534 | 26,480 |
 | Replace **uh** with **q** | 886,242 | 589 | 62,381 |
 | Swap **u** and **uh** alone | 914,567 | 21,893 | 65,758 |
 | Swap **u** and **uh**, use **uhr** for bird | 898,026 | 829 | 68,066 |
 
-**A simpler pattern to learn.** Try **ai, ei, oi** and **au, ou** for the five diphthongs. This gives *my day* → **mai dei** and *go home* → **gou houm**. In compact spelling, replacing **ā, ō** with **ei, ou** would remove two special letters. The pairs are spelling conventions. Read them as units, with a hyphen for separate sounds. The keyboard experiment saves only 63 characters. Test reading and learning before changing familiar words.
+**Adopted spelling.** Both modes use **ai, ei, oi** and **au, ou** for the five diphthongs. This gives *my day* → **mai dei** and *go home* → **gou houm**. In symbol spelling, **ei, ou** replaced **ā, ō**. The pairs are spelling conventions. Read them as units, with a hyphen for separate sounds. The keyboard experiment saves only 63 characters.
 
 **Fewer keystrokes.** Giving schwa the unused letter **q** saves 7.9% in this sample. Compare *about* → **qbaut**, *banana* → **bqnanq** and *teacher* → **teechqr**. The unfamiliar appearance is a reason to test this separately. The result cannot predict savings in ordinary prose because common words have no extra weight.
 
@@ -45,7 +46,7 @@ The test counted 76,271 schwas (including unstressed r-colored endings), 7,021 C
 
 Swapping **u** and **uh** alone requires **teechu-r** to keep stressed **ur** distinct. The better trial assigns **ur** to the unstressed ending and **uhr** to the stressed vowel. Read the longest match first. Write a separate CUP vowel followed by r as **uh-r**. The trial saves 64,495 characters (6.7%) and preserves **diskus** (discus) versus **diskuhs** (discuss). It permits a three-letter unit, a tradeoff compared with the original two-letter limit.
 
-These trials leave the active alphabet and AI prompt unchanged.
+The schwa trials leave the active alphabet and AI prompt unchanged.
 
 ## Method and reproduction
 

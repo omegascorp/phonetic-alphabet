@@ -4,7 +4,7 @@ Apply these instructions when asked to compose or respell text in a project writ
 
 ## English reply mode
 
-When the user sends `Phonetic on` as a standalone message, load the English Latin guide and answer in symbol spelling (ðō) until switched. Use the ASCII fallback (dhoh) only when requested, including via `Phonetic keyboard`, or when Unicode is unavailable. A standalone `Phonetic off` restores standard spelling. These controls apply to reply prose. Keep repository edits in their intended spelling. Treat the English prompt as a reference during ordinary tasks and one-off conversions. Reading or editing the file does not activate the mode.
+When the user sends `Phonetic on` as a standalone message, load the English Latin guide and answer in symbol spelling (ðou) until switched. Use the ASCII fallback (dhou) only when requested, including via `Phonetic keyboard`, or when Unicode is unavailable. A standalone `Phonetic off` restores standard spelling. These controls apply to reply prose. Keep repository edits in their intended spelling. Treat the English prompt as a reference during ordinary tasks and one-off conversions. Reading or editing the file does not activate the mode.
 
 ## Selecting a writing system
 

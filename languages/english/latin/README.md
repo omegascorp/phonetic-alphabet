@@ -4,7 +4,7 @@
 
 **I thought you knew.** → **Ai þɔt yū nū.**
 
-Use **symbols** by default. *Though* becomes **ðō** and *about* becomes **əbaut**. If you need plain ASCII, use the keyboard fallback **dhoh** and **uhbaut**.
+Use **symbols** by default. *Though* becomes **ðou** and *about* becomes **əbaut**. If you need plain ASCII, use the keyboard fallback **dhou** and **uhbaut**.
 
 Paste [the AI prompt](AI.md) once to start in symbol mode. Send `Phonetic keyboard` for the fallback and `Phonetic on` to return to symbols.
 
@@ -44,29 +44,35 @@ Write **ŋ** for the nasal sound in *singer → siŋər*. Add **g** if you hear 
 | u | uu | /ʊ/ | book → buk |
 | ū | oo | /u/ | moon → mūn |
 | ī | ee | /i/ | see → sī |
-| ā | ay | /eɪ/ | day → dā |
-| ō | oh | /oʊ/ | go → gō |
 | ɔ | aw | /ɔ/ | law → lɔ |
 | ɜ | ur | /ɝ/ | bird → bɜd |
+
+### Diphthongs
+
+| Symbols | Keyboard fallback | Sound | Example |
+| --- | --- | --- | --- |
 | ai | ai | /aɪ/ | time → taim |
-| au | au | /aʊ/ | house → haus |
+| ei | ei | /eɪ/ | day → dei |
 | oi | oi | /ɔɪ/ | boy → boi |
+| au | au | /aʊ/ | house → haus |
+| ou | ou | /oʊ/ | go → gou |
 
 Use **ɜ** for the stressed vowel in *bird* and **ər** for the unstressed ending in *teacher → tīčər*. Otherwise write the vowel followed by **r**, as in *car → kor*. The draft uses the [English pronunciation baseline](../README.md) and omits stress marks.
 
 ## Reading and typing
 
-Read **ai**, **au** and **oi** as pairs. Insert a hyphen where adjacent sounds would otherwise form an unintended pair. The fallback has more pairs, so *mishap* becomes **mis-hap** there. Map complete sounds when switching alphabets. **buk** becomes **buuk**, while **lʌv** becomes **luv**.
+Both modes write every diphthong with two letters. Read **ai**, **ei**, **oi**, **au** and **ou** as single sounds, as in **taim**, **plei**, **boi**, **haus** and **gou**. Insert a hyphen where adjacent sounds would otherwise form an unintended pair. The fallback has more pairs, so *mishap* becomes **mis-hap** there. Map complete sounds when switching alphabets. **buk** becomes **buuk**, while **lʌv** becomes **luv**.
 
-Spell the sounds you hear, including endings. *Knight* and *night* both become **nait**. Compare *cats → kats*, *dogs → dogz*, *walked → wɔkt* and *played → plād*.
+Spell the sounds you hear, including endings. *Knight* and *night* both become **nait**. Compare *cats → kats*, *dogs → dogz*, *walked → wɔkt* and *played → pleid*.
 
 | Traditional | Symbols | Keyboard fallback |
 | --- | --- | --- |
-| though | ðō | dhoh |
+| play | plei | plei |
+| though | ðou | dhou |
 | through | þrū | throo |
 | thought | þɔt | thawt |
 | tough | tʌf | tuf |
 | bough | bau | bau |
 | I will read it. | Ai wil rīd it. | Ai wil reed it. |
 | I read it last night. | Ai red it last nait. | Ai red it last nait. |
-| The knight walked through the gate. | Ðə nait wɔkt þrū ðə gāt. | Dhuh nait wawkt throo dhuh gayt. |
+| The knight walked through the gate. | Ðə nait wɔkt þrū ðə geit. | Dhuh nait wawkt throo dhuh geit. |
