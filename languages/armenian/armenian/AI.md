@@ -1,7 +1,16 @@
-# Writing Armenian in Armenian script
+# Writing with the Armenian script drafts
 
-Status — planned. The [language baseline](../README.md) and [alphabet](README.md) are still open.
+Use the [shared sound table](README.md) and exactly one variety guide, [Eastern](eastern/) or [Western](western/). If the request leaves the variety open, ask which reading to use. For a comparison, label the two results.
 
-For a conversion request, explain that this experiment has no agreed spelling rules yet. Ask for the user's rules or offer to draft a proposal. Use supplied rules for the current request and label any proposed conventions as provisional.
+Both varieties follow the finalized ո and ու rules. Check converted words for leftover ո or Ո. Preserve these letters in quoted source spellings and protected text.
 
-For a design request, choose a spoken variety with the user, map its sounds to Armenian letters and test the mapping against the shared Armenian examples. Keep the other script's spelling choices independent.
+1. Preserve wording and grammar. A request to respell is not a request to translate between varieties.
+2. Use the speaker's pronunciation first, then the [tested examples](../), then the selected guide. Read source ու pronounced /u/ as a unit and write ւ (uppercase Ւ). Write /v/ as վ even when the source uses ւ. Write /o/ as օ and /vo/ as վօ. Do not infer /vo/ from initial position alone. Resolve ե, և and եւ by sound. Write stable schwas only.
+3. Select consonants from the chosen table. Never apply a blanket substitution to an existing Armenian text. Read the output back in the chosen variety.
+4. Keep punctuation, capitalization, code, links and uncertain names intact. Leave words with unresolved sounds unchanged or ask if they matter to the request. Return only the respelling unless asked for notes.
+
+| Input | Eastern | Western |
+| --- | --- | --- |
+| Ես, որ, ով։ | Յէս, վօր, օվ։ | Յէս, վօր, օվ։ |
+| Գրել, տուն, գիրք։ | Գըրէլ, տւն, գիրք։ | Քըրէլ, տւն, քիրք։ |
+| Ով, Որ, ՏՈՒՆ։ | Օվ, Վօր, ՏՒՆ։ | Օվ, Վօր, ՏՒՆ։ |
