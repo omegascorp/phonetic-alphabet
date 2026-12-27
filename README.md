@@ -27,4 +27,8 @@ To compare two scripts, start with the same spoken variety and sample words. Rec
 
 A new chat needs the prompt again unless your assistant has it in saved instructions or can read this repository's [AGENTS.md](AGENTS.md). The switches are prompt conventions, so they depend on the assistant following the instructions.
 
-For Armenian, start with the [alphabet comparison](languages/armenian/armenian/ALPHABET.md) or choose the [Eastern](languages/armenian/armenian/eastern/) or [Western](languages/armenian/armenian/western/) script reform draft. The [Armenian writing instructions](languages/armenian/armenian/AI.md) cover both. The Armenian Latin and Russian experiments are still in planning.
+For Armenian, start with the [alphabet comparison](languages/armenian/armenian/ALPHABET.md) or choose the [Eastern](languages/armenian/armenian/eastern/) or [Western](languages/armenian/armenian/western/) script reform draft. The [Armenian writing instructions](languages/armenian/armenian/AI.md) cover both. The Armenian Latin experiment remains open.
+
+## Try Russian Cyrillic
+
+The [Russian draft](languages/russian/cyrillic/) keeps all 33 letters, restores ё, marks stress and lists a small set of consonant changes. Paste the [Russian prompt](languages/russian/cyrillic/AI.md) into a chat. Use `Russian on` and `Russian off` to switch. The Russian Latin experiment remains open.
