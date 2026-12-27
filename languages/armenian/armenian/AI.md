@@ -1,5 +1,7 @@
 # Writing with the Armenian script drafts
 
+For a standalone chat, paste the full [Eastern prompt](eastern/AI.md) or [Western prompt](western/AI.md). Each includes the chosen alphabet and examples.
+
 Use the [shared sound table](README.md) and exactly one variety guide, [Eastern](eastern/) or [Western](western/). If the request leaves the variety open, ask which reading to use. For a comparison, label the two results.
 
 Both varieties follow the finalized ո and ու rules. Check converted words for leftover ո or Ո. Preserve these letters in quoted source spellings and protected text.

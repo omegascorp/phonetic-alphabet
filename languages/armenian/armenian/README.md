@@ -2,6 +2,21 @@
 
 Draft 0.1 covers the shared vowel rules and two sets of consonant choices. Pick [Eastern](eastern/) or [Western](western/) first. Apply the rules to pronunciation, since the same original letter can have several readings.
 
+[Side-by-side alphabet and pronunciation](ALPHABET.md) · [All guides and practice materials](../README.md#guides-and-practice)
+
+## Alphabet in both cases
+
+The [Eastern alphabet](eastern/#alphabet) and [Western alphabet](western/#alphabet) list uppercase and lowercase forms in Armenian alphabetical order, with the sound assigned to each letter in that draft.
+
+| Reading | Lowercase | Initial capital | All capitals |
+| --- | --- | --- | --- |
+| /o/ | օ | Օ | Օ |
+| /vo/ | վօ | Վօ | ՎՕ |
+| /u/ | ւ | Ւ | Ւ |
+| /je/ | յէ | Յէ | ՅԷ |
+
+Only the first letter of a sequence takes an initial capital. For example, **որ → վօր**, **Որ → Վօր**, **ՈՐ → ՎՕՐ**.
+
 ## Vowels
 
 | Sound | Write | Example |
@@ -36,7 +51,7 @@ When **ու** represents /u/, read both source letters together before handling 
 
 | Broad IPA | Proposed letters in the same order |
 | --- | --- |
-| /m n l ɾ/ | մ ն լ ր |
+| /m n l ɾ r/ | մ ն լ ր ռ |
 | /s z ʃ ʒ/ | ս զ շ ժ |
 | /f v h j/ | ֆ վ հ յ |
 | /χ ʁ/ | խ ղ |
