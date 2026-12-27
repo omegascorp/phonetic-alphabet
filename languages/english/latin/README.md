@@ -1,80 +1,24 @@
 # Phonetic English
 
-**She sees three ships.** → **Šī sīz þrī šips.**
+Paste [the combined AI prompt](AI.md) into a chat. It starts in American symbol spelling. Send one of the commands below on its own to change the pronunciation. The individual prompts are for chats that use only one variety.
 
-**I thought you knew.** → **Ai þot yū nū.**
-
-Use **symbols** by default. *Though* becomes **ðou** and *about* becomes **əbaut**. If you need plain ASCII, use the keyboard fallback **dhou** and **ehbaut**.
-
-Paste [the AI prompt](AI.md) once to start in symbol mode. Send `Phonetic keyboard` for the fallback and `Phonetic on` to return to symbols.
-
-## Draft 0.1
-
-- [Spelling rules](RULES.md) define the default pronunciation and how to handle exceptions.
-- [Dictionary](DICTIONARY.md) lists common words and pronunciation choices.
-- [Examples](EXAMPLES.md) show the system in connected prose.
-- [Tests](TESTS.md) give expected results for writers and AI assistants.
-- [Vowel study](research/) compares mergers and alternative keyboard spellings.
-
-## Consonants
-
-Keep **b d f h k l m n p r s t v w z**. Always use **g** as in *go*, **j** as in *jump* and **y** as in *yes*. Use **k** or **s** for the sounds of c, **kw** for the start of *queen*, and **ks** or **gz** for x as pronounced.
-
-| Symbols | Keyboard fallback | Sound | Example |
-| --- | --- | --- | --- |
-| š | sh | /ʃ/ | ship → šip |
-| ž | zh | /ʒ/ | vision → vižən |
-| č | ch | /tʃ/ | chat → čæt |
-| þ | th | /θ/ | think → þiŋk |
-| ð | dh | /ð/ | this → ðis |
-| ŋ | ng | /ŋ/ | sing → siŋ |
-
-Write **ŋ** for the nasal sound in *singer → siŋər*. Add **g** if you hear it separately, as in *finger → fiŋgər* and *English → Iŋgliš*. The keyboard equivalents are **ng** and **ngg**.
-
-## Vowels
-
-Compare *cat → kæt*, *car → kar* and *core → kor*. In keyboard mode these are **kaet**, **kar** and **kor**.
-
-| Symbols | Keyboard fallback | Sound | Example |
-| --- | --- | --- | --- |
-| æ | ae | /æ/ | cat → kæt |
-| e | e | /ɛ/ | bed → bed |
-| i | i | /ɪ/ | sit → sit |
-| a | a | /ɑ/ | hot → hat |
-| ʌ | uh | /ʌ/ | love → lʌv |
-| ə | eh | /ə/ | about → əbaut |
-| u | u | /ʊ/ | book → buk |
-| ū | oo | /u/ | moon → mūn |
-| ī | ee | /i/ | see → sī |
-| o | o | /ɔ/ | law → lo |
-| ɜr | uhr | /ɝ/ | bird → bɜrd |
-
-### Diphthongs
-
-| Symbols | Keyboard fallback | Sound | Example |
-| --- | --- | --- | --- |
-| ai | ai | /aɪ/ | time → taim |
-| ei | ei | /eɪ/ | day → dei |
-| oi | oi | /ɔɪ/ | boy → boi |
-| au | au | /aʊ/ | house → haus |
-| ou | ou | /oʊ/ | go → gou |
-
-Read **ɜr** as one stressed vowel in *bird → bɜrd*. In keyboard mode use **uhr** for **ɜr** (*bird → buhrd*) and **ehr** for **ər** (*teacher → teechehr*). Keep **ur** for *poor → pur*. Otherwise write the vowel followed by **r**, as in *car → kar*. The draft uses the [English pronunciation baseline](../README.md) and omits stress marks.
-
-## Reading and typing
-
-Both modes write every diphthong with two letters. Read **ai**, **ei**, **oi**, **au** and **ou** as single sounds, as in **taim**, **plei**, **boi**, **haus** and **gou**. Insert a hyphen where adjacent sounds would otherwise form an unintended pair. The fallback has more pairs, so *mishap* becomes **mis-haep** there. Map complete sounds when switching alphabets. In keyboard mode **buk** stays **buk**, **mūn** becomes **moon**, and **kʌp** becomes **kuhp**.
-
-Spell the sounds you hear, including endings. *Knight* and *night* both become **nait**. Compare *cats → kæts*, *dogs → dagz*, *walked → wokt* and *played → pleid*.
-
-| Traditional | Symbols | Keyboard fallback |
+| Command | Profile | “We play in the park.” |
 | --- | --- | --- |
-| play | plei | plei |
-| though | ðou | dhou |
-| through | þrū | throo |
-| thought | þot | thot |
-| tough | tʌf | tuhf |
-| bough | bau | bau |
-| I will read it. | Ai wil rīd it. | Ai wil reed it. |
-| I read it last night. | Ai red it læst nait. | Ai red it laest nait. |
-| The knight walked through the gate. | Ðə nait wokt þrū ðə geit. | Dheh nait wokt throo dheh geit. |
+| `Phonetic US` or `Phonetic on` | [General American](american/) | Wī plei in ðə park. |
+| `Phonetic UK` | [Standard Southern British](british/) | Wī plei in ðə pāk. |
+| `Phonetic AU` | [General Australian](australian/) | Wī plæi in ðə pāk. |
+
+Use `Phonetic keyboard` for ASCII or `Phonetic symbols` for Unicode in the current accent. For example, Australian **plæi** becomes **play** in keyboard mode. Use `Phonetic off` for ordinary spelling. The switches are instructions to an assistant, so they rely on it following the prompt.
+
+## Guides and practice
+
+| Material | Combined | American | British | Australian |
+| --- | --- | --- | --- | --- |
+| Alphabet | [All sounds](ALPHABET.md) | [US](american/) | [UK](british/) | [AU](australian/) |
+| Rules | [Shared](RULES.md) | [US](american/RULES.md) | [UK](british/RULES.md) | [AU](australian/RULES.md) |
+| Dictionary | [Compare](DICTIONARY.md) | [US](american/DICTIONARY.md) | [UK](british/DICTIONARY.md) | [AU](australian/DICTIONARY.md) |
+| Examples | [Compare](EXAMPLES.md) | [US](american/EXAMPLES.md) | [UK](british/EXAMPLES.md) | [AU](australian/EXAMPLES.md) |
+| AI prompt | [Switch accents](AI.md) | [US](american/AI.md) | [UK](british/AI.md) | [AU](australian/AI.md) |
+| Tests | [Shared checks](TESTS.md) | [US](american/TESTS.md) | [UK](british/TESTS.md) | [AU](australian/TESTS.md) |
+
+The [research notes](research/VARIETIES.md) explain the inventory choices. The previous [US vowel study](research/) remains available. The new spelling choices are drafts for speaker review.

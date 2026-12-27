@@ -70,7 +70,7 @@ def read_form(field):
 
 
 def project_forms():
-    table = Path(__file__).resolve().parents[1] / "DICTIONARY.md"
+    table = Path(__file__).resolve().parents[1] / "american" / "DICTIONARY.md"
     for line in table.read_text().splitlines():
         if line.startswith("| ") and not line.startswith(("| ---", "| Traditional", "| Word")):
             for field in line.split("|")[3].strip().lower().split(", "):

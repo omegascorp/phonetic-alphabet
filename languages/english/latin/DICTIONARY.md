@@ -1,114 +1,131 @@
-# Phonetic English dictionary
+# English word comparison
 
-Draft 0.1 · [Rules](RULES.md) · [Alphabet](README.md)
+Choose the pronunciation first. These are citation forms, with unstressed articles and present-tense *read*. Use **red** for past-tense *read*. For linking r see the [rules](RULES.md).
 
-Use the Symbols column by default. A supplied pronunciation takes priority. Variant alternatives use symbols.
+[American](american/WORDS.md) · [British](british/DICTIONARY.md) · [Australian](australian/DICTIONARY.md)
 
-## Everyday words
-
-| Traditional | Symbols | Keyboard fallback | Reading |
+| Word | American | British | Australian |
 | --- | --- | --- | --- |
-| a | ə | eh | article |
-| an | ən | ehn | article |
-| the | ðə | dheh | before a consonant sound |
-| the | ðī | dhee | before a vowel sound or emphasized |
-| I | Ai | Ai | pronoun |
-| you | yū | yoo |  |
-| we | wī | wee |  |
-| they | ðei | dhei |  |
-| he | hī | hee |  |
-| she | šī | shee |  |
-| my | mai | mai |  |
-| your | yor | yor |  |
-| this | ðis | dhis |  |
-| that | ðæt | dhaet |  |
-| these | ðīz | dheez |  |
-| those | ðouz | dhouz |  |
-| is | iz | iz |  |
-| are | ar | ar | /ɑɹ/ |
-| or | or | or | /ɔɹ/ |
-| was | wʌz | wuhz |  |
-| were | wɜr | wuhr |  |
-| have | hæv | haev |  |
-| do | dū | doo |  |
-| does | dʌz | duhz | verb |
-| of | ʌv | uhv |  |
-| for | for | for |  |
-| from | frʌm | fruhm |  |
-| with | wið | widh |  |
-| and | ænd | aend |  |
-| can | kæn | kaen |  |
-| could | kud | kud |  |
-| should | šud | shud |  |
-| would | wud | wud |  |
-| to, too, two | tū | too | full forms |
-| one, won | wʌn | wuhn |  |
-| where, wear | wer | wer |  |
-| their, there | ðer | dher |  |
-| here, hear | hir | hir |  |
-| know, no | nou | nou |  |
-| new, knew | nū | noo |  |
-| how | hau | hau |  |
-| what | wʌt | wuht |  |
-| why | wai | wai |  |
-| yes | yes | yes |  |
-| hello | həlou | hehlou |  |
-| please | plīz | pleez |  |
-| thank | þæŋk | thaengk |  |
-| ready | redī | redee |  |
-
-## Pronunciation and spelling contrasts
-
-| Traditional | Symbols | Keyboard fallback | Reading |
-| --- | --- | --- | --- |
-| English | Iŋgliš | Ingglish | /ɪŋɡlɪʃ/ |
-| sing, singer | siŋ, siŋər | sing, singehr | /ŋ/ |
-| finger, longer | fiŋgər, laŋgər | finggehr, langgehr | /ŋɡ/ in the comparative of long |
-| bank, think | bæŋk, þiŋk | baengk, thingk | /ŋk/ |
-| cot, caught | kat, kot | kat, kot | distinct vowels |
-| book, moon | buk, mūn | buk, moon | /ʊ/ and /u/ |
-| about, banana, support | əbaut, bənænə, səport | ehbaut, behnaeneh, sehport | schwa |
-| button, little, rhythm | bʌtən, litəl, riðəm | buhtehn, litehl, ridhehm | syllabic consonants |
-| bird, teacher | bɜrd, tīčər | buhrd, teechehr | stressed and unstressed |
-| bear, beer | ber, bir | ber, bir |  |
-| cat, car, core | kæt, kar, kor | kaet, kar, kor | /æ/, /ɑ/, /ɔ/ |
-| more | mor | mor |  |
-| fire, poor | fair, pur | fair, pur |  |
-| read | rīd | reed | present tense or infinitive |
-| read | red | red | past tense or past participle |
-| record | rekərd | rekehrd | noun |
-| record | rikord | rikord | verb |
-| lead | līd | leed | guide |
-| lead | led | led | metal |
-| wind | wind | wind | moving air |
-| wind | waind | waind | turn |
-| use | yūs | yoos | noun |
-| use | yūz | yooz | verb |
-| live | liv | liv | reside |
-| live | laiv | laiv | broadcasting now |
-| house, houses | haus, hauziz | haus, hauziz | nouns |
-| don't, I'm, wouldn't | doun't, Ai'm, wudən't | doun't, Ai'm, wudehn't | match source apostrophe style |
-| going to, gonna | gouiŋ tū, gʌnə | gouing too, guhneh | preserve the source form |
-
-## Variant defaults
-
-| Word | Symbols | Keyboard fallback | Alternative when requested |
-| --- | --- | --- | --- |
-| either | īðər | eedhehr | aiðər |
-| route | rūt | root | raut |
-| tomato | təmeitou | tehmeitou | təmatou with /ɑ/ |
-| often | ofən | ofehn | oftən |
-| with | wið | widh | wiþ |
-| poor | pur | pur | por |
-| fire | fair | fair | faiər |
-
-## Names and borrowed words
-
-| Traditional | Symbols | Keyboard fallback |
-| --- | --- | --- |
-| Michael | Maikəl | Maikehl |
-| George | Jorj | Jorj |
-| London | Lʌndən | Luhndehn |
-| café | kæfei | kaefei |
-| résumé | rezəmei | rezehmei |
-| ballet | bælei | baelei |
+| kit | kit | kit | kit |
+| dress | dres | dres | dres |
+| trap | træp | træp | træp |
+| lot | lat | lɒt | lɒt |
+| palm | pam | pām | pām |
+| strut | strʌt | strʌt | strʌt |
+| foot | fut | fut | fut |
+| fleece | flīs | flīs | flīs |
+| goose | gūs | gūs | gūs |
+| thought | þot | þot | þot |
+| comma | kamə | kɒmə | kɒmə |
+| nurse | nɜrs | nɜs | nɜs |
+| near | nir | nî | niə |
+| square | skwer | skwē | skwē |
+| face | feis | feis | fæis |
+| price | prais | prais | prais |
+| choice | čois | čois | čois |
+| mouth | mauþ | mauþ | mæuþ |
+| goat | gout | gəut | gəut |
+| cat | kæt | kæt | kæt |
+| car | kar | kā | kā |
+| core | kor | ko | ko |
+| cot | kat | kɒt | kɒt |
+| caught | kot | kot | kot |
+| hot | hat | hɒt | hɒt |
+| hat | hæt | hæt | hæt |
+| heart | hart | hāt | hāt |
+| park | park | pāk | pāk |
+| pork | pork | pok | pok |
+| father | faðər | fāðə | fāðə |
+| bath | bæþ | bāþ | bāþ |
+| dance | dæns | dāns | dæns |
+| last | læst | lāst | lāst |
+| glass | glæs | glās | glās |
+| water | wotər | wotə | wotə |
+| better | betər | betə | betə |
+| teacher | tīčər | tīčə | tīčə |
+| singer | siŋər | siŋə | siŋə |
+| finger | fiŋgər | fiŋə | fiŋə |
+| bird | bɜrd | bɜd | bɜd |
+| word | wɜrd | wɜd | wɜd |
+| first | fɜrst | fɜst | fɜst |
+| world | wɜrld | wɜld | wɜld |
+| work | wɜrk | wɜk | wɜk |
+| bear | ber | bē | bē |
+| beer | bir | bî | biə |
+| here | hir | hî | hiə |
+| there | ðer | ðē | ðē |
+| poor | pur | po | po |
+| more | mor | mo | mo |
+| far | far | fā | fā |
+| red | red | red | red |
+| rain | rein | rein | ræin |
+| day | dei | dei | dæi |
+| play | plei | plei | plæi |
+| time | taim | taim | taim |
+| today | tədei | tədei | tədæi |
+| go | gou | gəu | gəu |
+| home | houm | həum | həum |
+| know | nou | nəu | nəu |
+| though | ðou | ðəu | ðəu |
+| through | þrū | þrū | þrū |
+| tough | tʌf | tʌf | tʌf |
+| bough | bau | bau | bæu |
+| house | haus | haus | hæus |
+| how | hau | hau | hæu |
+| boy | boi | boi | boi |
+| about | əbaut | əbaut | əbæut |
+| book | buk | buk | buk |
+| moon | mūn | mūn | mūn |
+| cup | kʌp | kʌp | kʌp |
+| new | nū | nyū | nyū |
+| tune | tūn | tyūn | tyūn |
+| news | nūz | nyūz | nyūz |
+| class | klæs | klās | klās |
+| ask | æsk | āsk | āsk |
+| after | æftər | āftə | āftə |
+| tomato | təmeitou | təmātəu | təmātəu |
+| letter | letər | letə | letə |
+| story | storī | storī | storī |
+| very | verī | verī | verī |
+| a | ə | ə | ə |
+| an | ən | ən | ən |
+| the | ðə | ðə | ðə |
+| I | Ai | Ai | Ai |
+| you | yū | yū | yū |
+| we | wī | wī | wī |
+| my | mai | mai | mai |
+| your | yor | yo | yo |
+| her | hɜr | hɜ | hɜ |
+| is | iz | iz | iz |
+| are | ar | ā | ā |
+| and | ænd | ænd | ænd |
+| can | kæn | kæn | kæn |
+| see | sī | sī | sī |
+| will | wil | wil | wil |
+| help | help | help | help |
+| in | in | in | in |
+| at | æt | æt | æt |
+| on | an | ɒn | ɒn |
+| to | tū | tū | tū |
+| for | for | fo | fo |
+| of | ʌv | ɒv | ɒv |
+| it | it | it | it |
+| read | rīd | rīd | rīd |
+| night | nait | nait | nait |
+| this | ðis | ðis | ðis |
+| that | ðæt | ðæt | ðæt |
+| she | šī | šī | šī |
+| sees | sīz | sīz | sīz |
+| three | þrī | þrī | þrī |
+| ships | šips | šips | šips |
+| ready | redī | redī | redī |
+| school | skūl | skūl | skūl |
+| big | big | big | big |
+| blue | blū | blū | blū |
+| by | bai | bai | bai |
+| bag | bæg | bæg | bæg |
+| shop | šap | šɒp | šɒp |
+| jump | jʌmp | jʌmp | jʌmp |
+| vision | vižən | vižən | vižən |
+| English | Iŋgliš | Iŋgliš | Iŋgliš |
+| tree | trī | trī | trī |

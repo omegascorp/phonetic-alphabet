@@ -1,5 +1,13 @@
 # English
 
-The [Latin experiment](latin/) starts with a broadly General American pronunciation. The draft distinguishes the vowels in *cot* and *caught*. Speakers who merge them would use one vowel for both.
+The [Latin alphabet experiment](latin/) has three pronunciation profiles. Each provides its own dictionary, worked examples, practice tests and standalone AI instructions.
 
-The first test is whether a reader can predict the pronunciations of *though*, *through*, *thought*, *tough* and *bough* from their new spellings.
+| Profile | Reference | Try “the teacher can dance” |
+| --- | --- | --- |
+| [American](latin/american/) | General American | ðə tīčər kæn dæns |
+| [British](latin/british/) | Contemporary Standard Southern British | ðə tīčə kæn dāns |
+| [Australian](latin/australian/) | General Australian | ðə tīčə kæn dæns |
+
+[Compare sounds](latin/ALPHABET.md) · [Compare words](latin/DICTIONARY.md) · [Compare sentences](latin/EXAMPLES.md) · [Copy the combined AI prompt](latin/AI.md)
+
+These profiles provide a starting point for each speaker. A specified pronunciation takes priority. The default remains American with distinct *cot* and *caught*.

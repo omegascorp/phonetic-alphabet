@@ -1,115 +1,146 @@
-"""Check the documented examples using the alphabet tables. Run with Python 3."""
-
+"""Check all English profiles, including the original US regression suite."""
+from itertools import product
 from pathlib import Path
 import re
+import runpy
 
 ROOT = Path(__file__).resolve().parent
 
 
-def read(name):
-    return (ROOT / name).read_text(encoding="utf-8")
+def read(file):
+    return (ROOT / file).read_text(encoding="utf-8")
 
 
-def rows(name):
-    for line in read(name).splitlines():
-        if line.startswith("|") and not line.startswith("| ---"):
-            yield [cell.strip() for cell in line[1:-1].split("|")]
+def rows(file):
+    for line in read(file).splitlines():
+        if line.startswith("| ") and not line.startswith("| ---"):
+            yield [s.strip() for s in line.strip("|").split("|")]
 
 
-letters = "b d f g h j k l m n p r s t v w y z".split()
-sounds = "b d f ɡ h dʒ k l m n p ɹ s t v w j z".split()
-alphabet = {sound: (letter, letter) for sound, letter in zip(sounds, letters)}
-for row in rows("README.md"):
-    if len(row) == 4 and row[2].startswith("/"):
-        alphabet[row[2].strip("/")] = tuple(row[:2])
-
-compact, keyboard = zip(*alphabet.values())
-assert len(set(keyboard)) == len(set(compact)) == len(alphabet) == 40
-conversion = dict(zip(keyboard, compact))
-max_width = max(map(len, keyboard))
+def table(file):
+    return list(rows(file))[1:]
 
 
-def spell(units, column):
-    symbols = [alphabet[unit][column] for unit in units]
-    pairs = compact if column == 0 else keyboard
-    result = ""
-    for previous, symbol in zip([""] + symbols, symbols):
-        if previous and previous + symbol[0] in pairs:
-            result += "-"
-        result += symbol
+def inventory(index):
+    result = {}
+    for row in rows("ALPHABET.md"):
+        if row[0] == "Symbols" or (len(row) == 4 and not row[2].startswith("/")):
+            continue
+        ipa = row[2].strip("/") if len(row) == 4 else row[2 + index]
+        if ipa != "—":
+            result[ipa] = tuple(row[:2])
     return result
 
 
-def to_compact(text):
-    result = ""
+def encode(units, alphabet, mode):
+    valid = {v[mode] for v in alphabet.values()}
+    prev = out = ""
+    for ipa in units:
+        token = alphabet[ipa][mode]
+        if prev and prev + token[0] in valid:
+            out += "-"
+        out += token
+        prev = token
+    return out
+
+
+def decode(text, alphabet, mode):
+    lookup = {pair[mode]: ipa for ipa, pair in alphabet.items()}
+    width = max(map(len, lookup))
+    text = text.lower()
     while text:
-        key = text[:max_width].lower()
-        while len(key) > 1 and key not in conversion:
-            key = key[:-1]
-        symbol = conversion.get(key, key)
-        result += symbol.capitalize() if text[0].isupper() else symbol
-        text = text[len(key):]
-    return result
+        if text.startswith("-"):
+            text = text[1:]
+            continue
+        token = text[:width]
+        while token and token not in lookup:
+            token = token[:-1]
+        if not token:
+            raise ValueError(f"Unknown spelling at {text}")
+        yield lookup[token]
+        text = text[len(token):]
 
 
-def check(actual, expected):
-    if actual != expected:
-        raise ValueError(f"{actual!r} differs from expected {expected!r}")
+def phrase(source, lexicon, link):
+    """Check our controlled examples. The only linking context here is before 'is'."""
+    def replace(match):
+        word = match[0]
+        value = lexicon[word]
+        if link and word in {"car", "teacher"} and source[match.end():].startswith(" is "):
+            value += "r"
+        return value
+    return re.sub("[a-z]+", replace, source.lower())
 
 
-count = 0
-cases = {}
-covered = set()
-for row in rows("TESTS.md"):
-    if row[0] == "Input":
-        continue
-    if len(row) == 3:
-        cases[row[0]] = row[1]
-        continue
-    word, units, *expected = row
-    covered.update(units.split())
-    for index, output in enumerate(expected):
-        value = spell(units.split(), index)
-        check(value.capitalize() if word.istitle() else value, output)
-    count += 1
+def check_profile(index, folder, code):
+    alphabet = inventory(index)
+    size = 43 if index else 40
+    assert len(alphabet) == size
+    for mode in (0, 1):
+        assert len({v[mode] for v in alphabet.values()}) == size
+        for pair in product(alphabet, repeat=2):
+            text = encode(pair, alphabet, mode)
+            assert tuple(decode(text, alphabet, mode)) == pair, (code, pair, text)
+    lexicon = {r[0].lower(): r[1 + index].lower() for r in table("DICTIONARY.md")}
+    for word, value in lexicon.items():
+        units = list(decode(value, alphabet, 0))
+        assert encode(units, alphabet, 0) == value, (code, word)
+    examples = {r[0]: r[1 + index] for r in table("EXAMPLES.md")}
+    for source, expected in examples.items():
+        assert phrase(source, lexicon, index) == expected.lower(), (code, source)
+    block = re.split(r"^.. — ", read("AI.md").split(code + " — ")[1], maxsplit=1, flags=re.M)[0]
+    vowels = {s: alphabet[s] for s in list(alphabet)[24:]}
+    assert dict(re.findall(r"(\w+)=/([^/]+)/", block)) == {v[0]: k for k, v in vowels.items()}
+    assert dict(re.findall(r"(\w+)=([a-z]+)", block)) == {s: k for s, k in vowels.values() if s != k}
+    prompts = re.findall(r"^(.+) -> (.+)$", block, re.M)
+    assert len(prompts) == 4
+    for source, value in prompts:
+        assert examples[source] == value, (code, source)
 
-assert covered == set(alphabet), set(alphabet) - covered
+    dictionary = table(folder + "/DICTIONARY.md" if index else "american/WORDS.md")
+    assert len(dictionary) == len(lexicon)
+    keyboard = {}
+    for word, ipa, symbols, typed in dictionary:
+        units = ipa.split()
+        assert symbols.lower() == lexicon[word.lower()]
+        for mode, value in enumerate((symbols, typed)):
+            assert encode(units, alphabet, mode) == value.lower(), word
+            assert list(decode(value, alphabet, mode)) == units, word
+        keyboard[word.lower()] = typed.lower()
+    assert keyboard.keys() == lexicon.keys()
+    if index:
+        assert (code + " — " + block.strip()) in read(folder + "/AI.md")
+        assert {r[2].strip("/"): tuple(r[:2]) for r in table(folder + "/README.md")} == vowels
+        for file in ("TESTS.md", "EXAMPLES.md"):
+            for source, symbols, typed in table(folder + "/" + file):
+                assert symbols == examples[source]
+                assert typed.lower() == phrase(source, keyboard, True), (folder, source)
+        passage, symbols, typed = re.findall(r"^> (.+)$", read(folder + "/EXAMPLES.md"), re.M)
+        assert symbols.lower() == phrase(passage, lexicon, True)
+        assert typed.lower() == phrase(passage, keyboard, True)
+    else:
+        for row in rows("american/README.md"):
+            if len(row) == 4 and row[2].startswith("/"):
+                assert alphabet[row[2].strip("/")] == tuple(row[:2])
+    print(f"{code}: {size} units, {len(lexicon)} shared words, {len(examples)} sentences passed")
+    return lexicon, alphabet
 
-samples = [(r[1], r[2]) for r in rows("README.md")
-           if len(r) == 3 and r[0] != "Traditional"]
-for section in read("EXAMPLES.md").split("## "):
-    passages = re.findall(r"^> (.*)$", section, re.M)
-    if passages:
-        size, remainder = divmod(len(passages), 3)
-        assert not remainder
-        samples.extend(zip(passages[size:2 * size], passages[2 * size:]))
-for row in rows("DICTIONARY.md"):
-    if row[0] not in ("Traditional", "Word"):
-        samples.append((row[1], row[2]))
-for short, typed in samples:
-    check(to_compact(typed), short)
 
-prompt = read("AI.md")
-check(cases["though"], "ðou")
-check(alphabet["æ"], ("æ", "ae"))
-check(alphabet["ɑ"], ("a", "a"))
-check(alphabet["ɔ"], ("o", "o"))
-check(alphabet["ɝ"], ("ɜr", "uhr"))
-check(spell(["ʌ", "ɹ"], 1), "uh-r")
-check(to_compact("buk moon kuhp ehbaut buhrd pur teechehr"), "buk mūn kʌp əbaut bɜrd pur tīčər")
-for sound, pair in zip(("aɪ", "eɪ", "ɔɪ", "aʊ", "oʊ"), ("ai", "ei", "oi", "au", "ou")):
-    check(alphabet[sound], (pair, pair))
-    assert pair in prompt
-for column in (0, 1):
-    check(spell(["ɑ", "ɛ"], column), "ae" if column == 0 else "a-e")
-    check(spell(["ɛ", "ɪ"], column), "e-i")
-    check(spell(["ɔ", "ʊ"], column), "o-u")
-check(dict(re.findall(r"(\w+)=([a-z]+)", prompt)), {
-    symbol: typed for symbol, typed in alphabet.values() if symbol != typed
-})
-examples = re.findall(r"^(.+) -> (.+)$", prompt, re.M)
-assert examples
-for source, output in examples:
-    check(output, cases[source])
-print(f"Passed {count} sound sequences, {len(samples)} paired examples "
-      f"and {len(examples)} prompt examples.")
+runpy.run_path(str(ROOT / "american/check.py"))
+profiles = {}
+for i, (name, code) in enumerate(zip(("american", "british", "australian"), ("US", "UK", "AU"))):
+    profiles[code] = check_profile(i, name, code)
+
+accent = "US"
+for command, output in table("TESTS.md"):
+    assert command in read("AI.md")
+    choice = command.split()[-1]
+    if choice in profiles or choice == "on":
+        accent = "US" if choice == "on" else choice
+    words, alphabet = profiles[accent]
+    if choice == "keyboard":
+        words = {k: encode(decode(v, alphabet, 0), alphabet, 1) for k, v in words.items()}
+    source = "We play in the park."
+    expected = source.lower() if choice == "off" else phrase(source, words, False)
+    assert output.lower() == expected, (command, output)
+print("Documented mode switches passed.")

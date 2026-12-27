@@ -20,7 +20,10 @@ To compare two scripts, start with the same spoken variety and sample words. Rec
 
 1. Copy the entire [English prompt](languages/english/latin/AI.md) into a chat. It contains the rules and starts the mode immediately.
 2. Ask questions in ordinary English. The assistant should answer in [symbol spelling](languages/english/latin/).
-3. Send `Phonetic keyboard` for the ASCII fallback (**dhou**), `Phonetic on` for symbols (**ðou**), or `Phonetic off` for ordinary English.
+3. Choose `Phonetic US`, `Phonetic UK` or `Phonetic AU`. Each starts in symbol spelling. `Phonetic on` selects American English.
+4. Send `Phonetic keyboard` or `Phonetic symbols` to change the writing mode without switching accents. Send `Phonetic off` for ordinary English.
+
+[Compare the three pronunciation profiles](languages/english/latin/ALPHABET.md) · [Hear the differences through spelling](languages/english/latin/EXAMPLES.md)
 
 A new chat needs the prompt again unless your assistant has it in saved instructions or can read this repository's [AGENTS.md](AGENTS.md). The switches are prompt conventions, so they depend on the assistant following the instructions.
 

@@ -15,7 +15,7 @@ This study compares ASCII keyboard fallbacks. The primary spelling uses symbols 
 
 A group counts once when two or more previously distinct sound sequences become identical. Existing homophones do not count. Some differences reflect stress, including secondary stress in *foreword*. The draft normally leaves stress unmarked, so the vowel may be the only visible clue. The figures measure collapsed forms in a dictionary, not misunderstandings in conversation.
 
-The [project dictionary](../DICTIONARY.md) alone has 104 distinct default forms. It catches *cot/caught*, *car/core* and *are/or* when **aw** merges with **o**, but misses the **uh/u** problem entirely. Its pronunciation choices differ from the larger dictionary, which already has the same first pronunciation for *cot* and *caught*. Use the speaker's pronunciation for an accent-specific version. Even if *cot* and *caught* sound alike, check *car* and *core* separately.
+The [project dictionary](../american/DICTIONARY.md) alone has 104 distinct default forms. It catches *cot/caught*, *car/core* and *are/or* when **aw** merges with **o**, but misses the **uh/u** problem entirely. Its pronunciation choices differ from the larger dictionary, which already has the same first pronunciation for *cot* and *caught*. Use the speaker's pronunciation for an accent-specific version. Even if *cot* and *caught* sound alike, check *car* and *core* separately.
 
 ## Current alphabet
 
