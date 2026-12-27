@@ -1,0 +1,79 @@
+# Phonetic English acceptance tests
+
+Draft 0.1 · [Rules](RULES.md) · [AI prompt](AI.md)
+
+For a manual check, paste the prompt into a fresh chat, then request a verbatim respelling of the input column only. Compare case, spaces, punctuation and spelling exactly, ignoring a final newline. Use the default accent unless a test specifies otherwise. Expect symbols by default. Repeat in keyboard mode to test the fallback.
+
+Run `python3 languages/english/latin/check.py` from the repository root to check the alphabet inventory, both spellings of the supplied sound sequences, paired examples and prompt examples. The script checks consistency. Pronunciation choices, context and live assistant behavior need human review.
+
+## Sound boundaries
+
+Each space in the sounds column separates one alphabet unit. These are broad sounds without stress marks.
+
+| Input | Sounds | Symbols | Keyboard fallback |
+| --- | --- | --- | --- |
+| yes | j ɛ s | yes | yes |
+| wet | w ɛ t | wet | wet |
+| zoo | z u | zū | zoo |
+| though | ð oʊ | ðō | dhoh |
+| English | ɪ ŋ ɡ l ɪ ʃ | Iŋgliš | Ingglish |
+| singer | s ɪ ŋ ə ɹ | siŋər | singuhr |
+| finger | f ɪ ŋ ɡ ə ɹ | fiŋgər | fingguhr |
+| think | θ ɪ ŋ k | þiŋk | thingk |
+| mishap | m ɪ s h æ p | mishap | mis-hap |
+| unhappy | ʌ n h æ p i | ʌnhapī | unhapee |
+| vision | v ɪ ʒ ə n | vižən | vizhuhn |
+| chat | tʃ æ t | čat | chat |
+| this | ð ɪ s | ðis | dhis |
+| judge | dʒ ʌ dʒ | jʌj | juj |
+| cot | k ɑ t | kot | kot |
+| caught | k ɔ t | kɔt | kawt |
+| book | b ʊ k | buk | buuk |
+| moon | m u n | mūn | moon |
+| bird | b ɝ d | bɜd | burd |
+| teacher | t i tʃ ə ɹ | tīčər | teechuhr |
+| about | ə b aʊ t | əbaut | uhbaut |
+| boy | b ɔɪ | boi | boi |
+| night | n aɪ t | nait | nait |
+| gate | ɡ eɪ t | gāt | gayt |
+| go | ɡ oʊ | gō | goh |
+| bed | b ɛ d | bed | bed |
+| hour | aʊ ə ɹ | auər | auuhr |
+| bookkeeper | b ʊ k k i p ə ɹ | bukkīpər | buukkeepuhr |
+
+## Context and formatting
+
+| Input | Expected symbols | Keyboard fallback |
+| --- | --- | --- |
+| though | ðō | dhoh |
+| She sees three ships. | Šī sīz þrī šips. | Shee seez three ships. |
+| I will read it. | Ai wil rīd it. | Ai wil reed it. |
+| I read it last night. | Ai red it last nait. | Ai red it last nait. |
+| How can I help you? | Hau kan Ai help yū? | Hau kan Ai help yoo? |
+| Record the record. | Rikɔrd ðə rekərd. | Rikawrd dhuh rekuhrd. |
+| The hour. The use. | Ðī auər. Ðə yūs. | Dhee auuhr. Dhuh yoos. |
+| A book and an egg. | Ə buk and ən eg. | Uh buuk and uhn eg. |
+| Two cats, two dogs, two dishes. | Tū kats, tū dogz, tū dišiz. | Too kats, too dogz, too dishiz. |
+| They walked, played and wanted more. | Ðā wɔkt, plād and wontid mɔr. | Dhay wawkt, playd and wontid mawr. |
+| I'm going to read. | Ai'm gōiŋ tū rīd. | Ai'm gohing too reed. |
+| I'm gonna read. | Ai'm gʌnə rīd. | Ai'm gunuh reed. |
+| I wouldn't. Don't! | Ai wudən't. Dōn't! | Ai wuuduhn't. Dohn't! |
+| The dog's ball. The dogs' ball. | Ðə dog'z bɔl. Ðə dogz' bɔl. | Dhuh dog'z bawl. Dhuh dogz' bawl. |
+| The button, the little cat, the rhythm. | Ðə bʌtən, ðə litəl kat, ðə riðəm. | Dhuh butuhn, dhuh lituhl kat, dhuh ridhuhm. |
+| Greenhouse, ice cream, bookkeeper. | Grīnhaus, ais krīm, bukkīpər. | Greenhaus, ais kreem, buukkeepuhr. |
+| Right, write, rite. | Rait, rait, rait. | Rait, rait, rait. |
+| Bear, beer, fire, poor. | Ber, bir, fair, pur. | Ber, bir, fair, puur. |
+| Either route. | Īðər rūt. | Eedhuhr root. |
+| George and Michael live in London. | Jɔrj and Maikəl liv in Lʌndən. | Jawrj and Maikuhl liv in Lunduhn. |
+| Café, résumé, ballet. | Kafā, rezəmā, balā. | Kafay, rezuhmay, balay. |
+| NASA, AI, HTML, 42. | NASA, AI, HTML, 42. | NASA, AI, HTML, 42. |
+| See `git status` and https://example.com. | Sī `git status` and https://example.com. | See `git status` and https://example.com. |
+| **She** sees AI. | **Šī** sīz AI. | **Shee** seez AI. |
+
+## Overrides and mode changes
+
+- With an explicit /raʊt/ pronunciation, *route* must become **raut**.
+- With a speaker who uses /ɑ/ in both words, *cot, caught* must become **kot, kot**.
+- For an isolated *read* with no context, ask which tense is meant.
+- With read-aloud mode requested, *NASA, AI* becomes **Nasə, ā ai**.
+- After loading the prompt alone, expect **Redī!**. Send **Phonetic off**, then ask for the number 2 in words. Expect **two**. Send **Phonetic on**, then repeat the same request. Expect **tū**. Switch with **Phonetic keyboard** and expect **too** for the same request.

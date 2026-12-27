@@ -1,0 +1,53 @@
+# Phonetic English spelling rules
+
+Draft 0.1 · [Alphabet](README.md) · [Dictionary](DICTIONARY.md) · [Examples](EXAMPLES.md) · [Tests](TESTS.md)
+
+The goal is one predictable spelling for a chosen sequence of sounds. Different pronunciations can yield different spellings. Reading the result cannot always recover the original spelling, meaning or stress.
+
+## 1. Choose a pronunciation
+
+1. Use a supplied pronunciation first. If the user requests a different accent, use its sounds where the alphabet supports them. Ask about an essential missing sound or leave the word unchanged. Avoid inventing a new letter mid-text.
+2. Otherwise use careful, conversational General American. Pronounce r, distinguish *cot* from *caught*, and use the [dictionary defaults](DICTIONARY.md) for variants. These are project choices. For a speaker who merges those vowels to /ɑ/, both words become **kot**.
+3. Read the sentence for meaning and tense. *I read it every day* uses **rīd**. *I read it yesterday* uses **red**. For isolated ambiguous input, ask which pronunciation is intended if possible. In a batch with no opportunity to ask, preserve the unresolved word.
+4. Use broad sounds. Keep t in *city → sitī* even if it sounds like a quick d. Keep the underlying sounds across word boundaries. Preserve *going to → gōiŋ tū* and write **gʌnə** only for an explicit *gonna* or a requested transcription of that pronunciation.
+
+## 2. Turn sounds into letters
+
+Use the [alphabet tables](README.md). Ordinary consonants **b d f h k l m n p r s t v w z** represent /b d f h k l m n p ɹ s t v w z/. Use **g j y** for /ɡ dʒ j/. Treat /tʃ/ and /dʒ/ as single sounds.
+
+- Ignore silent letters. Write a repeated sound twice only when both are pronounced. *Happy* becomes **hapī**. *Bookkeeper* becomes **bukkīpər** when both k sounds are retained.
+- Write /ŋ/ as **ŋ**, /ŋɡ/ as **ŋg**, and /ŋk/ as **ŋk**. Thus *sing*, *English* and *think* become **siŋ**, **Iŋgliš** and **þiŋk**.
+- Use symbols by default. Read **ai au oi** as pairs. Add a hyphen when adjacent separate sounds would form an unintended pair. Keep source punctuation.
+- Use the [keyboard fallback](README.md) only by request or when Unicode is unavailable. Map each complete sound separately. The fallback also treats **sh** as one sound, so *mishap* needs **mis-hap** there. Read the longest match first.
+
+## 3. Vowels, stress and reductions
+
+Stress guides vowel selection. Omit stress marks in ordinary output. A contrast that depends only on stress, such as *insight* and *incite* pronounced /ɪnsaɪt/ with different stress, is lost. Write both **insait**.
+
+- Use **ə** for schwa /ə/, **ʌ** for /ʌ/ and **i** for /ɪ/. Unstressed vowels can also keep their full sound, as in the final **ī** of **hapī**.
+- Normalize syllabic n, l and m to **ən**, **əl** and **əm**. Examples include **bʌtən**, **litəl** and **riðəm**.
+- Write stressed /ɝ/ as **ɜ** and unstressed /ɚ/ as **ər**. For other vowels, append **r**. Use **er** in *bear*, **ir** in *beer*, **or** in *car*, **ɔr** in *more*, **ur** in *poor* and **air** in *fire*. An explicitly pronounced extra schwa in *fire* gives **faiər**.
+- In ordinary running text, use **ə** for the article *a*, **ən** for *an*, and **ðə** or **ðī** for *the* before a consonant or vowel sound respectively. Compare **ðə yūs** (the use) and **ðī auər** (the hour). For emphasis use **ā**, **an** and **ðī**.
+- To keep written conversions consistent, use full forms for other function words unless a reduction is requested. Examples include **tū** for *to*, **kan** for *can* and **and** for *and*. Explicit reduced speech can give **tə**, **kən** and **ən**.
+
+## 4. Endings and word boundaries
+
+| Ending | Selection | Examples |
+| --- | --- | --- |
+| Plural, possessive or third-person s | **iz** after s, z, š, ž, č, j. Otherwise **s** after voiceless sounds and **z** elsewhere. | kats, dogz, dišiz |
+| Regular past tense | **id** after t or d. Otherwise **t** after voiceless sounds and **d** elsewhere. | wontid, wɔkt, plād |
+| Standard -ing | **iŋ** | rʌniŋ, siŋiŋ |
+
+Use the actual pronunciation for irregular forms and stems that change, as in *house → haus*, *houses → hauziz*. Homophones share a spelling, so *right*, *write* and *rite* all become **rait**.
+
+Keep apostrophes. Put a contraction's apostrophe before its final contracted sound or group, as in **Ai'm**, **dōn't** and **wudən't**. Keep a possessive apostrophe before the spoken ending, as in **dog'z** and **Jāmz'iz**. A silent plural possessive apostrophe stays at the end, as in **dogz'**.
+
+Preserve word breaks, joined compounds and punctuation. Spell each spoken part in sequence, then check the joins for accidental pairs. *Greenhouse* becomes **grīnhaus** and *ice cream* becomes **ais krīm**.
+
+## 5. Names, formatting and other languages
+
+- Capitalize sentence starts and proper nouns. Keep **Ai** for the pronoun *I*. Capitalize the initial symbol, as in **Ð**. Preserve all-caps emphasis, as in *SHE → ŠĪ*.
+- Use known pronunciations for people and places. Follow a person's own pronunciation when provided. Preserve uncertain names, case-sensitive brands and identifiers.
+- Keep acronyms, initialisms, abbreviations and numbers as written by default. In requested read-aloud text, spell their spoken forms, such as *NASA → Nasə*, *AI → ā ai* and *Dr. → doktər* for Doctor.
+- Use an English pronunciation for established loanwords such as *café → kafā*. Leave passages in other languages intact unless asked to transcribe them.
+- Preserve layout, Markdown syntax, code, commands, URLs, email addresses and link targets. Respell ordinary visible link text. Leave quoted spelling examples unchanged when the spelling itself is the subject.
