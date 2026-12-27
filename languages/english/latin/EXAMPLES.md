@@ -10,14 +10,14 @@ Draft 0.1 · [Alphabet](README.md) · [Rules](RULES.md) · [Dictionary](DICTIONA
 
 **Symbols**
 
-> Kan yū help mī rīd ðis buk?
-> Yes! Ai red it last nait.
-> Wʌt dʌz ðis wɜd mīn?
+> Kæn yū help mī rīd ðis buk?
+> Yes! Ai red it læst nait.
+> Wʌt dʌz ðis wɜrd mīn?
 
 **Keyboard fallback**
 
-> Kan yoo help mee reed dhis buuk?
-> Yes! Ai red it last nait.
+> Kaen yoo help mee reed dhis buuk?
+> Yes! Ai red it laest nait.
 > Wut duz dhis wurd meen?
 
 ## A short story
@@ -26,11 +26,11 @@ Draft 0.1 · [Alphabet](README.md) · [Rules](RULES.md) · [Dictionary](DICTIONA
 
 **Symbols**
 
-> Maikəl and Ai wɔkt þrū ðə geit. Ə litəl dog ran ʌp tū ʌs. It had ə red bɔl in its mauþ.
+> Maikəl ænd Ai wokt þrū ðə geit. Ə litəl dag ræn ʌp tū ʌs. It hæd ə red bol in its mauþ.
 
 **Keyboard fallback**
 
-> Maikuhl and Ai wawkt throo dhuh geit. Uh lituhl dog ran up too us. It had uh red bawl in its mauth.
+> Maikuhl aend Ai wokt throo dhuh geit. Uh lituhl dag raen up too us. It haed uh red bol in its mauth.
 
 ## A pronunciation lesson
 
@@ -38,7 +38,7 @@ Draft 0.1 · [Alphabet](README.md) · [Rules](RULES.md) · [Dictionary](DICTIONA
 
 **Symbols**
 
-> Ðə siŋər siŋz in Iŋgliš. Šī points tū ðə wɜd wið hɜ fiŋgər.
+> Ðə siŋər siŋz in Iŋgliš. Šī points tū ðə wɜrd wið hɜr fiŋgər.
 
 **Keyboard fallback**
 
@@ -52,8 +52,8 @@ Listen for the extra g in *English* and *finger*. It is absent from *singer*.
 
 **Ordinary reply** — Boil water. Put a tea bag in a cup. Add the water and wait three minutes.
 
-**Symbol reply** — Boil wɔtər. Put ə tī bag in ə kʌp. Ad ðə wɔtər and weit þrī minits.
+**Symbol reply** — Boil wotər. Put ə tī bæg in ə kʌp. Æd ðə wotər ænd weit þrī minits.
 
-**Keyboard fallback** — Boil wawtuhr. Puut uh tee bag in uh kup. Ad dhuh wawtuhr and weit three minits.
+**Keyboard fallback** — Boil wotuhr. Puut uh tee baeg in uh kup. Aed dhuh wotuhr aend weit three minits.
 
-Keep the spelling of technical content intact, as in “Run `git status` and send mī ðə rizʌlt.”
+Keep the spelling of technical content intact, as in “Run `git status` ænd send mī ðə rizʌlt.”

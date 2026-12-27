@@ -1,6 +1,6 @@
 # Can the English vowel table be smaller?
 
-This study compares ASCII keyboard fallbacks. The primary spelling uses symbols such as **ə** and **ðou**. The original keyboard baseline is retained for comparison.
+This study compares ASCII keyboard fallbacks. The primary spelling uses symbols such as **ə** and **ðou**. The historical tables use the original keyboard baseline, where **a**, **o** and **aw** correspond to today’s **ae**, **a** and **o**.
 
 **Recommendation for draft 0.1** — Keep the 16 vowel spellings for the default accent. All 120 possible pairs of vowel units have at least one contrast in the dictionary test. A smaller set of printed symbols is still possible. Different sounds can share a letter as long as the full spellings remain distinct.
 
@@ -15,16 +15,20 @@ This study compares ASCII keyboard fallbacks. The primary spelling uses symbols 
 
 A group counts once when two or more previously distinct sound sequences become identical. Existing homophones do not count. Some differences reflect stress, including secondary stress in *foreword*. The draft normally leaves stress unmarked, so the vowel may be the only visible clue. The figures measure collapsed forms in a dictionary, not misunderstandings in conversation.
 
-The [project dictionary](../DICTIONARY.md) alone has 102 distinct default forms. It catches *cot/caught* and *are/or* when **aw** merges with **o**, but misses the **uh/u** problem entirely. Its pronunciation choices differ from the larger dictionary, which already has the same first pronunciation for *cot* and *caught*. Use the speaker's pronunciation for an accent-specific version. Even if *cot* and *caught* sound alike, check *car* and *core* separately.
+The [project dictionary](../DICTIONARY.md) alone has 104 distinct default forms. It catches *cot/caught*, *car/core* and *are/or* when **aw** merges with **o**, but misses the **uh/u** problem entirely. Its pronunciation choices differ from the larger dictionary, which already has the same first pronunciation for *cot* and *caught*. Use the speaker's pronunciation for an accent-specific version. Even if *cot* and *caught* sound alike, check *car* and *core* separately.
 
-## Reversible alternatives
+## Current alphabet
+
+Both modes preserved all 117,493 encoded pronunciations when decoded. The symbol version used 810,571 characters including 34 separator hyphens. The keyboard fallback used 971,583 characters including 573 separators. The contrast *cat, car, core* is **kæt, kar, kor** in symbols and **kaet, kar, kor** in the fallback.
+
+## Historical keyboard experiments
 
 Each spelling was decoded back to its original sound sequence. All entries passed for all five systems. Character counts include separators, with each dictionary entry counted once.
 
 | Keyboard variant | Characters | Separator hyphens | Entries containing changed units |
 | --- | ---: | ---: | ---: |
 | Original spelling | 962,521 | 597 | 0 |
-| Current spelling with **ei, ou** | 962,458 | 534 | 26,480 |
+| Original with **ei, ou** only | 962,458 | 534 | 26,480 |
 | Replace **uh** with **q** | 886,242 | 589 | 62,381 |
 | Swap **u** and **uh** alone | 914,567 | 21,893 | 65,758 |
 | Swap **u** and **uh**, use **uhr** for bird | 898,026 | 829 | 68,066 |

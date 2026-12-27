@@ -19,25 +19,25 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | he | hī | hee |  |
 | she | šī | shee |  |
 | my | mai | mai |  |
-| your | yɔr | yawr |  |
+| your | yor | yor |  |
 | this | ðis | dhis |  |
-| that | ðat | dhat |  |
+| that | ðæt | dhaet |  |
 | these | ðīz | dheez |  |
 | those | ðouz | dhouz |  |
 | is | iz | iz |  |
-| are | or | or | /ɑɹ/ |
-| or | ɔr | awr | /ɔɹ/ |
+| are | ar | ar | /ɑɹ/ |
+| or | or | or | /ɔɹ/ |
 | was | wʌz | wuz |  |
-| were | wɜ | wur |  |
-| have | hav | hav |  |
+| were | wɜr | wur |  |
+| have | hæv | haev |  |
 | do | dū | doo |  |
 | does | dʌz | duz | verb |
 | of | ʌv | uv |  |
-| for | fɔr | fawr |  |
+| for | for | for |  |
 | from | frʌm | frum |  |
 | with | wið | widh |  |
-| and | and | and |  |
-| can | kan | kan |  |
+| and | ænd | aend |  |
+| can | kæn | kaen |  |
 | could | kud | kuud |  |
 | should | šud | shuud |  |
 | would | wud | wuud |  |
@@ -54,7 +54,7 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | yes | yes | yes |  |
 | hello | həlou | huhlou |  |
 | please | plīz | pleez |  |
-| thank | þaŋk | thangk |  |
+| thank | þæŋk | thaengk |  |
 | ready | redī | redee |  |
 
 ## Pronunciation and spelling contrasts
@@ -63,20 +63,21 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | --- | --- | --- | --- |
 | English | Iŋgliš | Ingglish | /ɪŋɡlɪʃ/ |
 | sing, singer | siŋ, siŋər | sing, singuhr | /ŋ/ |
-| finger, longer | fiŋgər, loŋgər | fingguhr, longguhr | /ŋɡ/ in the comparative of long |
-| bank, think | baŋk, þiŋk | bangk, thingk | /ŋk/ |
-| cot, caught | kot, kɔt | kot, kawt | distinct vowels |
+| finger, longer | fiŋgər, laŋgər | fingguhr, langguhr | /ŋɡ/ in the comparative of long |
+| bank, think | bæŋk, þiŋk | baengk, thingk | /ŋk/ |
+| cot, caught | kat, kot | kat, kot | distinct vowels |
 | book, moon | buk, mūn | buuk, moon | /ʊ/ and /u/ |
-| about, banana, support | əbaut, bənanə, səpɔrt | uhbaut, buhnanuh, suhpawrt | schwa |
+| about, banana, support | əbaut, bənænə, səport | uhbaut, buhnaenuh, suhport | schwa |
 | button, little, rhythm | bʌtən, litəl, riðəm | butuhn, lituhl, ridhuhm | syllabic consonants |
-| bird, teacher | bɜd, tīčər | burd, teechuhr | stressed and unstressed |
+| bird, teacher | bɜrd, tīčər | burd, teechuhr | stressed and unstressed |
 | bear, beer | ber, bir | ber, bir |  |
-| car, more | kor, mɔr | kor, mawr |  |
+| cat, car, core | kæt, kar, kor | kaet, kar, kor | /æ/, /ɑ/, /ɔ/ |
+| more | mor | mor |  |
 | fire, poor | fair, pur | fair, puur |  |
 | read | rīd | reed | present tense or infinitive |
 | read | red | red | past tense or past participle |
 | record | rekərd | rekuhrd | noun |
-| record | rikɔrd | rikawrd | verb |
+| record | rikord | rikord | verb |
 | lead | līd | leed | guide |
 | lead | led | led | metal |
 | wind | wind | wind | moving air |
@@ -95,10 +96,10 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | --- | --- | --- | --- |
 | either | īðər | eedhuhr | aiðər |
 | route | rūt | root | raut |
-| tomato | təmeitou | tuhmeitou | təmotou with /ɑ/ |
-| often | ɔfən | awfuhn | ɔftən |
+| tomato | təmeitou | tuhmeitou | təmatou with /ɑ/ |
+| often | ofən | ofuhn | oftən |
 | with | wið | widh | wiþ |
-| poor | pur | puur | pɔr |
+| poor | pur | puur | por |
 | fire | fair | fair | faiər |
 
 ## Names and borrowed words
@@ -106,8 +107,8 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | Traditional | Symbols | Keyboard fallback |
 | --- | --- | --- |
 | Michael | Maikəl | Maikuhl |
-| George | Jɔrj | Jawrj |
+| George | Jorj | Jorj |
 | London | Lʌndən | Lunduhn |
-| café | kafei | kafei |
+| café | kæfei | kaefei |
 | résumé | rezəmei | rezuhmei |
-| ballet | balei | balei |
+| ballet | bælei | baelei |

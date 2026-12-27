@@ -48,12 +48,18 @@ def pair_report(data):
     print("Vowel pairs without a single-position contrast:", sorted(missing))
 
 
+# Keep the original study units stable for reproducing historical comparisons.
+KEYBOARD = {"ay": "ei", "oh": "ou", "a": "ae", "o": "a", "aw": "o"}
+SYMBOLS = {**KEYBOARD, "a": "æ", "u": "ʌ", "uh": "ə", "uu": "u", "ee": "ī",
+           "oo": "ū", "ur": "ɜr", "sh": "š", "zh": "ž", "ch": "č", "th": "þ",
+           "dh": "ð", "ng": "ŋ"}
+
+
 def read_form(field):
-    # Translate current diphthongs into the study's original unit names.
-    current = {"ei": "ay", "ou": "oh"}
+    current = {KEYBOARD.get(x, x): x for x in UNITS}
     tokens = []
     while field:
-        token = field[:2] if field[:2] in UNITS or field[:2] in current else field[0]
+        token = field[:2] if field[:2] in current else field[0]
         tokens.append(current.get(token, token))
         field = field[len(token):]
     return tuple(tokens)
@@ -136,7 +142,9 @@ if __name__ == "__main__":
     collision_report(data, "aw -> o", {"aw": ("o",)})
     collision_report(data, "aw -> o except before r", {"aw": ("o",)}, True)
     spelling_report(data, "baseline", {})
-    spelling_report(data, "current diphthongs", {"ay":"ei", "oh":"ou"})
+    spelling_report(data, "current keyboard", KEYBOARD)
+    spelling_report(data, "current symbols", SYMBOLS)
+    spelling_report(data, "diphthongs only", {"ay":"ei", "oh":"ou"})
     spelling_report(data, "one-key schwa", {"uh":"q"})
     spelling_report(data, "swap with stressed uhr", {"uh":"u", "u":"uh", "ur":"uhr"})
     spelling_report(data, "swap only", {"uh":"u", "u":"uh"})

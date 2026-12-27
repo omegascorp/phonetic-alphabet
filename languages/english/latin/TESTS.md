@@ -22,17 +22,29 @@ Each space in the sounds column separates one alphabet unit. These are broad sou
 | singer | s ɪ ŋ ə ɹ | siŋər | singuhr |
 | finger | f ɪ ŋ ɡ ə ɹ | fiŋgər | fingguhr |
 | think | θ ɪ ŋ k | þiŋk | thingk |
-| mishap | m ɪ s h æ p | mishap | mis-hap |
-| unhappy | ʌ n h æ p i | ʌnhapī | unhapee |
+| mishap | m ɪ s h æ p | mishæp | mis-haep |
+| unhappy | ʌ n h æ p i | ʌnhæpī | unhaepee |
 | vision | v ɪ ʒ ə n | vižən | vizhuhn |
-| chat | tʃ æ t | čat | chat |
+| chat | tʃ æ t | čæt | chaet |
 | this | ð ɪ s | ðis | dhis |
 | judge | dʒ ʌ dʒ | jʌj | juj |
-| cot | k ɑ t | kot | kot |
-| caught | k ɔ t | kɔt | kawt |
+| cat | k æ t | kæt | kaet |
+| car | k ɑ ɹ | kar | kar |
+| core | k ɔ ɹ | kor | kor |
+| hat | h æ t | hæt | haet |
+| hot | h ɑ t | hat | hat |
+| father | f ɑ ð ə ɹ | faðər | fadhuhr |
+| park | p ɑ ɹ k | park | park |
+| pork | p ɔ ɹ k | pork | pork |
+| cot | k ɑ t | kat | kat |
+| caught | k ɔ t | kot | kot |
 | book | b ʊ k | buk | buuk |
 | moon | m u n | mūn | moon |
-| bird | b ɝ d | bɜd | burd |
+| bird | b ɝ d | bɜrd | burd |
+| word | w ɝ d | wɜrd | wurd |
+| world | w ɝ l d | wɜrld | wurld |
+| first | f ɝ s t | fɜrst | furst |
+| search | s ɝ tʃ | sɜrč | surch |
 | teacher | t i tʃ ə ɹ | tīčər | teechuhr |
 | about | ə b aʊ t | əbaut | uhbaut |
 | boy | b ɔɪ | boi | boi |
@@ -47,28 +59,30 @@ Each space in the sounds column separates one alphabet unit. These are broad sou
 
 | Input | Expected symbols | Keyboard fallback |
 | --- | --- | --- |
+| Cat, car, core. | Kæt, kar, kor. | Kaet, kar, kor. |
+| The first word. | Ðə fɜrst wɜrd. | Dhuh furst wurd. |
 | play | plei | plei |
 | though | ðou | dhou |
 | She sees three ships. | Šī sīz þrī šips. | Shee seez three ships. |
 | I will read it. | Ai wil rīd it. | Ai wil reed it. |
-| I read it last night. | Ai red it last nait. | Ai red it last nait. |
-| How can I help you? | Hau kan Ai help yū? | Hau kan Ai help yoo? |
-| Record the record. | Rikɔrd ðə rekərd. | Rikawrd dhuh rekuhrd. |
+| I read it last night. | Ai red it læst nait. | Ai red it laest nait. |
+| How can I help you? | Hau kæn Ai help yū? | Hau kaen Ai help yoo? |
+| Record the record. | Rikord ðə rekərd. | Rikord dhuh rekuhrd. |
 | The hour. The use. | Ðī auər. Ðə yūs. | Dhee auuhr. Dhuh yoos. |
-| A book and an egg. | Ə buk and ən eg. | Uh buuk and uhn eg. |
-| Two cats, two dogs, two dishes. | Tū kats, tū dogz, tū dišiz. | Too kats, too dogz, too dishiz. |
-| They walked, played and wanted more. | Ðei wɔkt, pleid and wontid mɔr. | Dhei wawkt, pleid and wontid mawr. |
+| A book and an egg. | Ə buk ænd ən eg. | Uh buuk aend uhn eg. |
+| Two cats, two dogs, two dishes. | Tū kæts, tū dagz, tū dišiz. | Too kaets, too dagz, too dishiz. |
+| They walked, played and wanted more. | Ðei wokt, pleid ænd wantid mor. | Dhei wokt, pleid aend wantid mor. |
 | I'm going to read. | Ai'm gouiŋ tū rīd. | Ai'm gouing too reed. |
 | I'm gonna read. | Ai'm gʌnə rīd. | Ai'm gunuh reed. |
 | I wouldn't. Don't! | Ai wudən't. Doun't! | Ai wuuduhn't. Doun't! |
-| The dog's ball. The dogs' ball. | Ðə dog'z bɔl. Ðə dogz' bɔl. | Dhuh dog'z bawl. Dhuh dogz' bawl. |
-| The button, the little cat, the rhythm. | Ðə bʌtən, ðə litəl kat, ðə riðəm. | Dhuh butuhn, dhuh lituhl kat, dhuh ridhuhm. |
+| The dog's ball. The dogs' ball. | Ðə dag'z bol. Ðə dagz' bol. | Dhuh dag'z bol. Dhuh dagz' bol. |
+| The button, the little cat, the rhythm. | Ðə bʌtən, ðə litəl kæt, ðə riðəm. | Dhuh butuhn, dhuh lituhl kaet, dhuh ridhuhm. |
 | Greenhouse, ice cream, bookkeeper. | Grīnhaus, ais krīm, bukkīpər. | Greenhaus, ais kreem, buukkeepuhr. |
 | Right, write, rite. | Rait, rait, rait. | Rait, rait, rait. |
 | Bear, beer, fire, poor. | Ber, bir, fair, pur. | Ber, bir, fair, puur. |
 | Either route. | Īðər rūt. | Eedhuhr root. |
-| George and Michael live in London. | Jɔrj and Maikəl liv in Lʌndən. | Jawrj and Maikuhl liv in Lunduhn. |
-| Café, résumé, ballet. | Kafei, rezəmei, balei. | Kafei, rezuhmei, balei. |
+| George and Michael live in London. | Jorj ænd Maikəl liv in Lʌndən. | Jorj aend Maikuhl liv in Lunduhn. |
+| Café, résumé, ballet. | Kæfei, rezəmei, bælei. | Kaefei, rezuhmei, baelei. |
 | NASA, AI, HTML, 42. | NASA, AI, HTML, 42. | NASA, AI, HTML, 42. |
 | See `git status` and https://example.com. | Sī `git status` and https://example.com. | See `git status` and https://example.com. |
 | **She** sees AI. | **Šī** sīz AI. | **Shee** seez AI. |
@@ -76,7 +90,7 @@ Each space in the sounds column separates one alphabet unit. These are broad sou
 ## Overrides and mode changes
 
 - With an explicit /raʊt/ pronunciation, *route* must become **raut**.
-- With a speaker who uses /ɑ/ in both words, *cot, caught* must become **kot, kot**.
+- With a speaker who uses /ɑ/ in both words, *cot, caught* must become **kat, kat**.
 - For an isolated *read* with no context, ask which tense is meant.
-- With read-aloud mode requested, *NASA, AI* becomes **Nasə, ei ai**.
+- With read-aloud mode requested, *NASA, AI* becomes **Næsə, ei ai**.
 - After loading the prompt alone, expect **Redī!**. Send **Phonetic off**, then ask for the number 2 in words. Expect **two**. Send **Phonetic on**, then repeat the same request. Expect **tū**. Switch with **Phonetic keyboard** and expect **too** for the same request.

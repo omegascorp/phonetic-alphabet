@@ -89,13 +89,18 @@ for short, typed in samples:
 
 prompt = read("AI.md")
 check(cases["though"], "ðou")
+check(alphabet["æ"], ("æ", "ae"))
+check(alphabet["ɑ"], ("a", "a"))
+check(alphabet["ɔ"], ("o", "o"))
+check(alphabet["ɝ"], ("ɜr", "ur"))
 for sound, pair in zip(("aɪ", "eɪ", "ɔɪ", "aʊ", "oʊ"), ("ai", "ei", "oi", "au", "ou")):
     check(alphabet[sound], (pair, pair))
     assert pair in prompt
 for column in (0, 1):
+    check(spell(["ɑ", "ɛ"], column), "ae" if column == 0 else "a-e")
     check(spell(["ɛ", "ɪ"], column), "e-i")
-    check(spell(["ɑ", "ʊ"], column), "o-u" if column == 0 else "o-uu")
-check(dict(re.findall(r"(.)=([a-z]+)", prompt)), {
+    check(spell(["ɔ", "ʊ"], column), "o-u" if column == 0 else "o-uu")
+check(dict(re.findall(r"(\w+)=([a-z]+)", prompt)), {
     symbol: typed for symbol, typed in alphabet.values() if symbol != typed
 })
 examples = re.findall(r"^(.+) -> (.+)$", prompt, re.M)

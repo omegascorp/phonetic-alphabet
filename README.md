@@ -16,7 +16,7 @@ To compare two scripts, start with the same spoken variety and sample words. Rec
 
 ## Try Phonetic English
 
-**How can I help you?** → **Hau kan Ai help yū?**
+**How can I help you?** → **Hau kæn Ai help yū?**
 
 1. Copy the entire [English prompt](languages/english/latin/AI.md) into a chat. It contains the rules and starts the mode immediately.
 2. Ask questions in ordinary English. The assistant should answer in [symbol spelling](languages/english/latin/).
