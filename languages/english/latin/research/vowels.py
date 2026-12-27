@@ -49,7 +49,8 @@ def pair_report(data):
 
 
 # Keep the original study units stable for reproducing historical comparisons.
-KEYBOARD = {"ay": "ei", "oh": "ou", "a": "ae", "o": "a", "aw": "o"}
+KEYBOARD = {"ay": "ei", "oh": "ou", "a": "ae", "o": "a", "aw": "o",
+            "uu": "u", "u": "uh", "uh": "eh", "ur": "uhr"}
 SYMBOLS = {**KEYBOARD, "a": "æ", "u": "ʌ", "uh": "ə", "uu": "u", "ee": "ī",
            "oo": "ū", "ur": "ɜr", "sh": "š", "zh": "ž", "ch": "č", "th": "þ",
            "dh": "ð", "ng": "ŋ"}
@@ -57,9 +58,12 @@ SYMBOLS = {**KEYBOARD, "a": "æ", "u": "ʌ", "uh": "ə", "uu": "u", "ee": "ī",
 
 def read_form(field):
     current = {KEYBOARD.get(x, x): x for x in UNITS}
+    width = max(map(len, current))
     tokens = []
     while field:
-        token = field[:2] if field[:2] in current else field[0]
+        token = field[:width]
+        while len(token) > 1 and token not in current:
+            token = token[:-1]
         tokens.append(current.get(token, token))
         field = field[len(token):]
     return tuple(tokens)

@@ -20,4 +20,4 @@ I will read it. -> Ai wil rīd it.
 I read it last night. -> Ai red it læst nait.
 How can I help you? -> Hau kæn Ai help yū?
 
-Only in keyboard mode, keep diphthongs intact (haus stays haus, gou stays gou) and map each remaining sound once (bɜrd becomes burd). Use š=sh ž=zh č=ch þ=th ð=dh ŋ=ng ʌ=u ə=uh u=uu ū=oo ī=ee æ=ae ɜr=ur. Keep the remaining letters. Read pairs left to right. Separate unintended pairs with a hyphen (mishæp becomes mis-haep). In this mode ðou becomes dhou and Redī! becomes Redee!
+Only in keyboard mode, keep diphthongs intact (haus stays haus, gou stays gou) and map each remaining sound once (bɜrd becomes buhrd). Use š=sh ž=zh č=ch þ=th ð=dh ŋ=ng ʌ=uh ə=eh ū=oo ī=ee æ=ae ɜr=uhr. Keep the remaining letters. Read the longest match first. Examples include buk, moon, kuhp, ehbaut, buhrd, pur and teechehr. Separate unintended combinations with a hyphen (mishæp becomes mis-haep). In this mode ðou becomes dhou and Redī! becomes Redee!

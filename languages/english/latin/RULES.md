@@ -18,7 +18,7 @@ Use the [alphabet tables](README.md). Ordinary consonants **b d f h k l m n p r 
 - Ignore silent letters. Write a repeated sound twice only when both are pronounced. *Happy* becomes **hæpī**. *Bookkeeper* becomes **bukkīpər** when both k sounds are retained.
 - Write /ŋ/ as **ŋ**, /ŋɡ/ as **ŋg**, and /ŋk/ as **ŋk**. Thus *sing*, *English* and *think* become **siŋ**, **Iŋgliš** and **þiŋk**.
 - Use symbols by default. In both modes write each diphthong as a pair. Use **ai** /aɪ/, **ei** /eɪ/, **oi** /ɔɪ/, **au** /aʊ/ and **ou** /oʊ/. Read left to right, consuming each pair once, as in *going → gouiŋ* (g + ou + i + ŋ). Add a hyphen when adjacent separate sounds would form an unintended pair. Keep source punctuation.
-- Use the [keyboard fallback](README.md) only by request or when Unicode is unavailable. Map each complete sound separately. The fallback also treats **sh** as one sound, so *mishap* needs **mis-haep** there. Read the longest match first.
+- Use the [keyboard fallback](README.md) only by request or when Unicode is unavailable. Map each complete sound separately. The fallback also treats **sh** as one sound, so *mishap* needs **mis-haep** there. Read the longest match first. **uhr** represents **ɜr**, **ehr** represents **ə** followed by **r**, and **ur** represents **u** followed by **r**. Use **uh-r** if /ʌ/ and /ɹ/ must be read separately.
 
 ## 3. Vowels, stress and reductions
 
@@ -27,7 +27,7 @@ Stress guides vowel selection. Omit stress marks in ordinary output. A contrast 
 - Write /æ/ as **æ** (keyboard **ae**), /ɑ/ as **a**, and /ɔ/ as **o**. Compare *hat → hæt* and *hot → hat*.
 - Use **ə** for schwa /ə/, **ʌ** for /ʌ/ and **i** for /ɪ/. Unstressed vowels can also keep their full sound, as in the final **ī** of **hæpī**.
 - Normalize syllabic n, l and m to **ən**, **əl** and **əm**. Examples include **bʌtən**, **litəl** and **riðəm**.
-- Write stressed /ɝ/ as **ɜr** and unstressed /ɚ/ as **ər**. The pair **ɜr** represents one sound. Convert it as a unit to **ur** in keyboard mode (*word → wɜrd → wurd*). For other vowels, append **r**. Use **er** in *bear*, **ir** in *beer*, **ar** in *car*, **or** in *core* and *more*, **ur** in *poor* and **air** in *fire*. An explicitly pronounced extra schwa in *fire* gives **faiər**.
+- Write stressed /ɝ/ as **ɜr** and unstressed /ɚ/ as **ər**. The pair **ɜr** represents one sound. Convert it as a unit to **uhr** in keyboard mode (*word → wɜrd → wuhrd*). For other vowels, append **r**. Use **er** in *bear*, **ir** in *beer*, **ar** in *car*, **or** in *core* and *more*, **ur** in *poor* and **air** in *fire*. An explicitly pronounced extra schwa in *fire* gives **faiər**.
 - In ordinary running text, use **ə** for the article *a*, **ən** for *an*, and **ðə** or **ðī** for *the* before a consonant or vowel sound respectively. Compare **ðə yūs** (the use) and **ðī auər** (the hour). For emphasis use **ei**, **æn** and **ðī**.
 - To keep written conversions consistent, use full forms for other function words unless a reduction is requested. Examples include **tū** for *to*, **kæn** for *can* and **ænd** for *and*. Explicit reduced speech can give **tə**, **kən** and **ən**.
 

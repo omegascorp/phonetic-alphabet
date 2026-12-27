@@ -16,9 +16,9 @@ Draft 0.1 · [Alphabet](README.md) · [Rules](RULES.md) · [Dictionary](DICTIONA
 
 **Keyboard fallback**
 
-> Kaen yoo help mee reed dhis buuk?
+> Kaen yoo help mee reed dhis buk?
 > Yes! Ai red it laest nait.
-> Wut duz dhis wurd meen?
+> Wuht duhz dhis wuhrd meen?
 
 ## A short story
 
@@ -30,7 +30,7 @@ Draft 0.1 · [Alphabet](README.md) · [Rules](RULES.md) · [Dictionary](DICTIONA
 
 **Keyboard fallback**
 
-> Maikuhl aend Ai wokt throo dhuh geit. Uh lituhl dag raen up too us. It haed uh red bol in its mauth.
+> Maikehl aend Ai wokt throo dheh geit. Eh litehl dag raen uhp too uhs. It haed eh red bol in its mauth.
 
 ## A pronunciation lesson
 
@@ -42,7 +42,7 @@ Draft 0.1 · [Alphabet](README.md) · [Rules](RULES.md) · [Dictionary](DICTIONA
 
 **Keyboard fallback**
 
-> Dhuh singuhr singz in Ingglish. Shee points too dhuh wurd widh hur fingguhr.
+> Dheh singehr singz in Ingglish. Shee points too dheh wuhrd widh huhr finggehr.
 
 Listen for the extra g in *English* and *finger*. It is absent from *singer*.
 
@@ -54,6 +54,6 @@ Listen for the extra g in *English* and *finger*. It is absent from *singer*.
 
 **Symbol reply** — Boil wotər. Put ə tī bæg in ə kʌp. Æd ðə wotər ænd weit þrī minits.
 
-**Keyboard fallback** — Boil wotuhr. Puut uh tee baeg in uh kup. Aed dhuh wotuhr aend weit three minits.
+**Keyboard fallback** — Boil wotehr. Put eh tee baeg in eh kuhp. Aed dheh wotehr aend weit three minits.
 
 Keep the spelling of technical content intact, as in “Run `git status` ænd send mī ðə rizʌlt.”

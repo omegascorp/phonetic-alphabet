@@ -26,6 +26,7 @@ for row in rows("README.md"):
 compact, keyboard = zip(*alphabet.values())
 assert len(set(keyboard)) == len(set(compact)) == len(alphabet) == 40
 conversion = dict(zip(keyboard, compact))
+max_width = max(map(len, keyboard))
 
 
 def spell(units, column):
@@ -33,7 +34,7 @@ def spell(units, column):
     pairs = compact if column == 0 else keyboard
     result = ""
     for previous, symbol in zip([""] + symbols, symbols):
-        if len(previous) == 1 and previous + symbol[0] in pairs:
+        if previous and previous + symbol[0] in pairs:
             result += "-"
         result += symbol
     return result
@@ -42,8 +43,9 @@ def spell(units, column):
 def to_compact(text):
     result = ""
     while text:
-        pair = text[:2].lower()
-        key = pair if pair in conversion else text[0].lower()
+        key = text[:max_width].lower()
+        while len(key) > 1 and key not in conversion:
+            key = key[:-1]
         symbol = conversion.get(key, key)
         result += symbol.capitalize() if text[0].isupper() else symbol
         text = text[len(key):]
@@ -92,14 +94,16 @@ check(cases["though"], "ðou")
 check(alphabet["æ"], ("æ", "ae"))
 check(alphabet["ɑ"], ("a", "a"))
 check(alphabet["ɔ"], ("o", "o"))
-check(alphabet["ɝ"], ("ɜr", "ur"))
+check(alphabet["ɝ"], ("ɜr", "uhr"))
+check(spell(["ʌ", "ɹ"], 1), "uh-r")
+check(to_compact("buk moon kuhp ehbaut buhrd pur teechehr"), "buk mūn kʌp əbaut bɜrd pur tīčər")
 for sound, pair in zip(("aɪ", "eɪ", "ɔɪ", "aʊ", "oʊ"), ("ai", "ei", "oi", "au", "ou")):
     check(alphabet[sound], (pair, pair))
     assert pair in prompt
 for column in (0, 1):
     check(spell(["ɑ", "ɛ"], column), "ae" if column == 0 else "a-e")
     check(spell(["ɛ", "ɪ"], column), "e-i")
-    check(spell(["ɔ", "ʊ"], column), "o-u" if column == 0 else "o-uu")
+    check(spell(["ɔ", "ʊ"], column), "o-u")
 check(dict(re.findall(r"(\w+)=([a-z]+)", prompt)), {
     symbol: typed for symbol, typed in alphabet.values() if symbol != typed
 })

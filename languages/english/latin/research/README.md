@@ -19,7 +19,7 @@ The [project dictionary](../DICTIONARY.md) alone has 104 distinct default forms.
 
 ## Current alphabet
 
-Both modes preserved all 117,493 encoded pronunciations when decoded. The symbol version used 810,571 characters including 34 separator hyphens. The keyboard fallback used 971,583 characters including 573 separators. The contrast *cat, car, core* is **kæt, kar, kor** in symbols and **kaet, kar, kor** in the fallback.
+Both modes preserved all 117,493 encoded pronunciations when decoded. The symbol version used 810,571 characters including 34 separator hyphens. The keyboard fallback used 981,115 characters including 603 separators. The contrast *cat, car, core* is **kæt, kar, kor** in symbols and **kaet, kar, kor** in the fallback.
 
 ## Historical keyboard experiments
 

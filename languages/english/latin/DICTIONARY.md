@@ -8,9 +8,9 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 
 | Traditional | Symbols | Keyboard fallback | Reading |
 | --- | --- | --- | --- |
-| a | ə | uh | article |
-| an | ən | uhn | article |
-| the | ðə | dhuh | before a consonant sound |
+| a | ə | eh | article |
+| an | ən | ehn | article |
+| the | ðə | dheh | before a consonant sound |
 | the | ðī | dhee | before a vowel sound or emphasized |
 | I | Ai | Ai | pronoun |
 | you | yū | yoo |  |
@@ -27,32 +27,32 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | is | iz | iz |  |
 | are | ar | ar | /ɑɹ/ |
 | or | or | or | /ɔɹ/ |
-| was | wʌz | wuz |  |
-| were | wɜr | wur |  |
+| was | wʌz | wuhz |  |
+| were | wɜr | wuhr |  |
 | have | hæv | haev |  |
 | do | dū | doo |  |
-| does | dʌz | duz | verb |
-| of | ʌv | uv |  |
+| does | dʌz | duhz | verb |
+| of | ʌv | uhv |  |
 | for | for | for |  |
-| from | frʌm | frum |  |
+| from | frʌm | fruhm |  |
 | with | wið | widh |  |
 | and | ænd | aend |  |
 | can | kæn | kaen |  |
-| could | kud | kuud |  |
-| should | šud | shuud |  |
-| would | wud | wuud |  |
+| could | kud | kud |  |
+| should | šud | shud |  |
+| would | wud | wud |  |
 | to, too, two | tū | too | full forms |
-| one, won | wʌn | wun |  |
+| one, won | wʌn | wuhn |  |
 | where, wear | wer | wer |  |
 | their, there | ðer | dher |  |
 | here, hear | hir | hir |  |
 | know, no | nou | nou |  |
 | new, knew | nū | noo |  |
 | how | hau | hau |  |
-| what | wʌt | wut |  |
+| what | wʌt | wuht |  |
 | why | wai | wai |  |
 | yes | yes | yes |  |
-| hello | həlou | huhlou |  |
+| hello | həlou | hehlou |  |
 | please | plīz | pleez |  |
 | thank | þæŋk | thaengk |  |
 | ready | redī | redee |  |
@@ -62,21 +62,21 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | Traditional | Symbols | Keyboard fallback | Reading |
 | --- | --- | --- | --- |
 | English | Iŋgliš | Ingglish | /ɪŋɡlɪʃ/ |
-| sing, singer | siŋ, siŋər | sing, singuhr | /ŋ/ |
-| finger, longer | fiŋgər, laŋgər | fingguhr, langguhr | /ŋɡ/ in the comparative of long |
+| sing, singer | siŋ, siŋər | sing, singehr | /ŋ/ |
+| finger, longer | fiŋgər, laŋgər | finggehr, langgehr | /ŋɡ/ in the comparative of long |
 | bank, think | bæŋk, þiŋk | baengk, thingk | /ŋk/ |
 | cot, caught | kat, kot | kat, kot | distinct vowels |
-| book, moon | buk, mūn | buuk, moon | /ʊ/ and /u/ |
-| about, banana, support | əbaut, bənænə, səport | uhbaut, buhnaenuh, suhport | schwa |
-| button, little, rhythm | bʌtən, litəl, riðəm | butuhn, lituhl, ridhuhm | syllabic consonants |
-| bird, teacher | bɜrd, tīčər | burd, teechuhr | stressed and unstressed |
+| book, moon | buk, mūn | buk, moon | /ʊ/ and /u/ |
+| about, banana, support | əbaut, bənænə, səport | ehbaut, behnaeneh, sehport | schwa |
+| button, little, rhythm | bʌtən, litəl, riðəm | buhtehn, litehl, ridhehm | syllabic consonants |
+| bird, teacher | bɜrd, tīčər | buhrd, teechehr | stressed and unstressed |
 | bear, beer | ber, bir | ber, bir |  |
 | cat, car, core | kæt, kar, kor | kaet, kar, kor | /æ/, /ɑ/, /ɔ/ |
 | more | mor | mor |  |
-| fire, poor | fair, pur | fair, puur |  |
+| fire, poor | fair, pur | fair, pur |  |
 | read | rīd | reed | present tense or infinitive |
 | read | red | red | past tense or past participle |
-| record | rekərd | rekuhrd | noun |
+| record | rekərd | rekehrd | noun |
 | record | rikord | rikord | verb |
 | lead | līd | leed | guide |
 | lead | led | led | metal |
@@ -87,28 +87,28 @@ Use the Symbols column by default. A supplied pronunciation takes priority. Vari
 | live | liv | liv | reside |
 | live | laiv | laiv | broadcasting now |
 | house, houses | haus, hauziz | haus, hauziz | nouns |
-| don't, I'm, wouldn't | doun't, Ai'm, wudən't | doun't, Ai'm, wuuduhn't | match source apostrophe style |
-| going to, gonna | gouiŋ tū, gʌnə | gouing too, gunuh | preserve the source form |
+| don't, I'm, wouldn't | doun't, Ai'm, wudən't | doun't, Ai'm, wudehn't | match source apostrophe style |
+| going to, gonna | gouiŋ tū, gʌnə | gouing too, guhneh | preserve the source form |
 
 ## Variant defaults
 
 | Word | Symbols | Keyboard fallback | Alternative when requested |
 | --- | --- | --- | --- |
-| either | īðər | eedhuhr | aiðər |
+| either | īðər | eedhehr | aiðər |
 | route | rūt | root | raut |
-| tomato | təmeitou | tuhmeitou | təmatou with /ɑ/ |
-| often | ofən | ofuhn | oftən |
+| tomato | təmeitou | tehmeitou | təmatou with /ɑ/ |
+| often | ofən | ofehn | oftən |
 | with | wið | widh | wiþ |
-| poor | pur | puur | por |
+| poor | pur | pur | por |
 | fire | fair | fair | faiər |
 
 ## Names and borrowed words
 
 | Traditional | Symbols | Keyboard fallback |
 | --- | --- | --- |
-| Michael | Maikəl | Maikuhl |
+| Michael | Maikəl | Maikehl |
 | George | Jorj | Jorj |
-| London | Lʌndən | Lunduhn |
+| London | Lʌndən | Luhndehn |
 | café | kæfei | kaefei |
-| résumé | rezəmei | rezuhmei |
+| résumé | rezəmei | rezehmei |
 | ballet | bælei | baelei |

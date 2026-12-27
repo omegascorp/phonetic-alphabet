@@ -4,7 +4,7 @@
 
 **I thought you knew.** → **Ai þot yū nū.**
 
-Use **symbols** by default. *Though* becomes **ðou** and *about* becomes **əbaut**. If you need plain ASCII, use the keyboard fallback **dhou** and **uhbaut**.
+Use **symbols** by default. *Though* becomes **ðou** and *about* becomes **əbaut**. If you need plain ASCII, use the keyboard fallback **dhou** and **ehbaut**.
 
 Paste [the AI prompt](AI.md) once to start in symbol mode. Send `Phonetic keyboard` for the fallback and `Phonetic on` to return to symbols.
 
@@ -41,13 +41,13 @@ Compare *cat → kæt*, *car → kar* and *core → kor*. In keyboard mode these
 | e | e | /ɛ/ | bed → bed |
 | i | i | /ɪ/ | sit → sit |
 | a | a | /ɑ/ | hot → hat |
-| ʌ | u | /ʌ/ | love → lʌv |
-| ə | uh | /ə/ | about → əbaut |
-| u | uu | /ʊ/ | book → buk |
+| ʌ | uh | /ʌ/ | love → lʌv |
+| ə | eh | /ə/ | about → əbaut |
+| u | u | /ʊ/ | book → buk |
 | ū | oo | /u/ | moon → mūn |
 | ī | ee | /i/ | see → sī |
 | o | o | /ɔ/ | law → lo |
-| ɜr | ur | /ɝ/ | bird → bɜrd |
+| ɜr | uhr | /ɝ/ | bird → bɜrd |
 
 ### Diphthongs
 
@@ -59,11 +59,11 @@ Compare *cat → kæt*, *car → kar* and *core → kor*. In keyboard mode these
 | au | au | /aʊ/ | house → haus |
 | ou | ou | /oʊ/ | go → gou |
 
-Read **ɜr** as one stressed vowel in *bird → bɜrd*. Use **ur** in keyboard mode (*burd*). Use **ər** for the unstressed ending in *teacher → tīčər*. Otherwise write the vowel followed by **r**, as in *car → kar*. The draft uses the [English pronunciation baseline](../README.md) and omits stress marks.
+Read **ɜr** as one stressed vowel in *bird → bɜrd*. In keyboard mode use **uhr** for **ɜr** (*bird → buhrd*) and **ehr** for **ər** (*teacher → teechehr*). Keep **ur** for *poor → pur*. Otherwise write the vowel followed by **r**, as in *car → kar*. The draft uses the [English pronunciation baseline](../README.md) and omits stress marks.
 
 ## Reading and typing
 
-Both modes write every diphthong with two letters. Read **ai**, **ei**, **oi**, **au** and **ou** as single sounds, as in **taim**, **plei**, **boi**, **haus** and **gou**. Insert a hyphen where adjacent sounds would otherwise form an unintended pair. The fallback has more pairs, so *mishap* becomes **mis-haep** there. Map complete sounds when switching alphabets. **buk** becomes **buuk**, while **lʌv** becomes **luv**.
+Both modes write every diphthong with two letters. Read **ai**, **ei**, **oi**, **au** and **ou** as single sounds, as in **taim**, **plei**, **boi**, **haus** and **gou**. Insert a hyphen where adjacent sounds would otherwise form an unintended pair. The fallback has more pairs, so *mishap* becomes **mis-haep** there. Map complete sounds when switching alphabets. In keyboard mode **buk** stays **buk**, **mūn** becomes **moon**, and **kʌp** becomes **kuhp**.
 
 Spell the sounds you hear, including endings. *Knight* and *night* both become **nait**. Compare *cats → kæts*, *dogs → dagz*, *walked → wokt* and *played → pleid*.
 
@@ -73,8 +73,8 @@ Spell the sounds you hear, including endings. *Knight* and *night* both become *
 | though | ðou | dhou |
 | through | þrū | throo |
 | thought | þot | thot |
-| tough | tʌf | tuf |
+| tough | tʌf | tuhf |
 | bough | bau | bau |
 | I will read it. | Ai wil rīd it. | Ai wil reed it. |
 | I read it last night. | Ai red it læst nait. | Ai red it laest nait. |
-| The knight walked through the gate. | Ðə nait wokt þrū ðə geit. | Dhuh nait wokt throo dhuh geit. |
+| The knight walked through the gate. | Ðə nait wokt þrū ðə geit. | Dheh nait wokt throo dheh geit. |

@@ -19,70 +19,72 @@ Each space in the sounds column separates one alphabet unit. These are broad sou
 | going | ɡ oʊ ɪ ŋ | gouiŋ | gouing |
 | though | ð oʊ | ðou | dhou |
 | English | ɪ ŋ ɡ l ɪ ʃ | Iŋgliš | Ingglish |
-| singer | s ɪ ŋ ə ɹ | siŋər | singuhr |
-| finger | f ɪ ŋ ɡ ə ɹ | fiŋgər | fingguhr |
+| singer | s ɪ ŋ ə ɹ | siŋər | singehr |
+| finger | f ɪ ŋ ɡ ə ɹ | fiŋgər | finggehr |
 | think | θ ɪ ŋ k | þiŋk | thingk |
 | mishap | m ɪ s h æ p | mishæp | mis-haep |
-| unhappy | ʌ n h æ p i | ʌnhæpī | unhaepee |
-| vision | v ɪ ʒ ə n | vižən | vizhuhn |
+| unhappy | ʌ n h æ p i | ʌnhæpī | uhnhaepee |
+| vision | v ɪ ʒ ə n | vižən | vizhehn |
 | chat | tʃ æ t | čæt | chaet |
 | this | ð ɪ s | ðis | dhis |
-| judge | dʒ ʌ dʒ | jʌj | juj |
+| judge | dʒ ʌ dʒ | jʌj | juhj |
 | cat | k æ t | kæt | kaet |
 | car | k ɑ ɹ | kar | kar |
 | core | k ɔ ɹ | kor | kor |
 | hat | h æ t | hæt | haet |
 | hot | h ɑ t | hat | hat |
-| father | f ɑ ð ə ɹ | faðər | fadhuhr |
+| father | f ɑ ð ə ɹ | faðər | fadhehr |
 | park | p ɑ ɹ k | park | park |
 | pork | p ɔ ɹ k | pork | pork |
 | cot | k ɑ t | kat | kat |
 | caught | k ɔ t | kot | kot |
-| book | b ʊ k | buk | buuk |
+| cup | k ʌ p | kʌp | kuhp |
+| poor | p ʊ ɹ | pur | pur |
+| book | b ʊ k | buk | buk |
 | moon | m u n | mūn | moon |
-| bird | b ɝ d | bɜrd | burd |
-| word | w ɝ d | wɜrd | wurd |
-| world | w ɝ l d | wɜrld | wurld |
-| first | f ɝ s t | fɜrst | furst |
-| search | s ɝ tʃ | sɜrč | surch |
-| teacher | t i tʃ ə ɹ | tīčər | teechuhr |
-| about | ə b aʊ t | əbaut | uhbaut |
+| bird | b ɝ d | bɜrd | buhrd |
+| word | w ɝ d | wɜrd | wuhrd |
+| world | w ɝ l d | wɜrld | wuhrld |
+| first | f ɝ s t | fɜrst | fuhrst |
+| search | s ɝ tʃ | sɜrč | suhrch |
+| teacher | t i tʃ ə ɹ | tīčər | teechehr |
+| about | ə b aʊ t | əbaut | ehbaut |
 | boy | b ɔɪ | boi | boi |
 | night | n aɪ t | nait | nait |
 | gate | ɡ eɪ t | geit | geit |
 | go | ɡ oʊ | gou | gou |
 | bed | b ɛ d | bed | bed |
-| hour | aʊ ə ɹ | auər | auuhr |
-| bookkeeper | b ʊ k k i p ə ɹ | bukkīpər | buukkeepuhr |
+| hour | aʊ ə ɹ | auər | auehr |
+| bookkeeper | b ʊ k k i p ə ɹ | bukkīpər | bukkeepehr |
 
 ## Context and formatting
 
 | Input | Expected symbols | Keyboard fallback |
 | --- | --- | --- |
 | Cat, car, core. | Kæt, kar, kor. | Kaet, kar, kor. |
-| The first word. | Ðə fɜrst wɜrd. | Dhuh furst wurd. |
+| The first word. | Ðə fɜrst wɜrd. | Dheh fuhrst wuhrd. |
 | play | plei | plei |
 | though | ðou | dhou |
 | She sees three ships. | Šī sīz þrī šips. | Shee seez three ships. |
 | I will read it. | Ai wil rīd it. | Ai wil reed it. |
 | I read it last night. | Ai red it læst nait. | Ai red it laest nait. |
 | How can I help you? | Hau kæn Ai help yū? | Hau kaen Ai help yoo? |
-| Record the record. | Rikord ðə rekərd. | Rikord dhuh rekuhrd. |
-| The hour. The use. | Ðī auər. Ðə yūs. | Dhee auuhr. Dhuh yoos. |
-| A book and an egg. | Ə buk ænd ən eg. | Uh buuk aend uhn eg. |
+| Record the record. | Rikord ðə rekərd. | Rikord dheh rekehrd. |
+| The hour. The use. | Ðī auər. Ðə yūs. | Dhee auehr. Dheh yoos. |
+| A book and an egg. | Ə buk ænd ən eg. | Eh buk aend ehn eg. |
 | Two cats, two dogs, two dishes. | Tū kæts, tū dagz, tū dišiz. | Too kaets, too dagz, too dishiz. |
 | They walked, played and wanted more. | Ðei wokt, pleid ænd wantid mor. | Dhei wokt, pleid aend wantid mor. |
 | I'm going to read. | Ai'm gouiŋ tū rīd. | Ai'm gouing too reed. |
-| I'm gonna read. | Ai'm gʌnə rīd. | Ai'm gunuh reed. |
-| I wouldn't. Don't! | Ai wudən't. Doun't! | Ai wuuduhn't. Doun't! |
-| The dog's ball. The dogs' ball. | Ðə dag'z bol. Ðə dagz' bol. | Dhuh dag'z bol. Dhuh dagz' bol. |
-| The button, the little cat, the rhythm. | Ðə bʌtən, ðə litəl kæt, ðə riðəm. | Dhuh butuhn, dhuh lituhl kaet, dhuh ridhuhm. |
-| Greenhouse, ice cream, bookkeeper. | Grīnhaus, ais krīm, bukkīpər. | Greenhaus, ais kreem, buukkeepuhr. |
+| I'm gonna read. | Ai'm gʌnə rīd. | Ai'm guhneh reed. |
+| I wouldn't. Don't! | Ai wudən't. Doun't! | Ai wudehn't. Doun't! |
+| The dog's ball. The dogs' ball. | Ðə dag'z bol. Ðə dagz' bol. | Dheh dag'z bol. Dheh dagz' bol. |
+| The button, the little cat, the rhythm. | Ðə bʌtən, ðə litəl kæt, ðə riðəm. | Dheh buhtehn, dheh litehl kaet, dheh ridhehm. |
+| Greenhouse, ice cream, bookkeeper. | Grīnhaus, ais krīm, bukkīpər. | Greenhaus, ais kreem, bukkeepehr. |
 | Right, write, rite. | Rait, rait, rait. | Rait, rait, rait. |
-| Bear, beer, fire, poor. | Ber, bir, fair, pur. | Ber, bir, fair, puur. |
-| Either route. | Īðər rūt. | Eedhuhr root. |
-| George and Michael live in London. | Jorj ænd Maikəl liv in Lʌndən. | Jorj aend Maikuhl liv in Lunduhn. |
-| Café, résumé, ballet. | Kæfei, rezəmei, bælei. | Kaefei, rezuhmei, baelei. |
+| Bear, beer, fire, poor. | Ber, bir, fair, pur. | Ber, bir, fair, pur. |
+| Either route. | Īðər rūt. | Eedhehr root. |
+| George and Michael live in London. | Jorj ænd Maikəl liv in Lʌndən. | Jorj aend Maikehl liv in Luhndehn. |
+| Café, résumé, ballet. | Kæfei, rezəmei, bælei. | Kaefei, rezehmei, baelei. |
 | NASA, AI, HTML, 42. | NASA, AI, HTML, 42. | NASA, AI, HTML, 42. |
 | See `git status` and https://example.com. | Sī `git status` and https://example.com. | See `git status` and https://example.com. |
 | **She** sees AI. | **Šī** sīz AI. | **Shee** seez AI. |
